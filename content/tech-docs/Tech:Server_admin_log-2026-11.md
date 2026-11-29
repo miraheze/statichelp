@@ -4,6 +4,37 @@ title: Tech:Server admin log/2026-11
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-11-28 
+
+* 12:29 Waki285: Corrected local edit counts for three users on newthreekingdomswiki to include archived revisions, then recalculated global edit counts for the five affected users (T16309)
+* 11:58 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php refreshImageMetadata --wiki=hommwiki --force --listfile=/tmp/t16051-webm-6rnp884i4tjndpakTQo (END - exit=0) (T16051)
+* 11:53 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php refreshImageMetadata --wiki=hommwiki --force --verbose --start=HotA_1.7.0-Data-HotA_vid-ROGERC-bik-ROGERC.webm --end=HotA_1.7.0-Data-HotA_vid-ROGERC-bik-ROGERC.webm (END - exit=0) (T16051)
+* 11:38 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': 'EditCountNeue'} to all - SUCCESS in 83s (T16493)
+* 11:36 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': 'EditCountNeue'} to all (T16493)
+* 11:28 Waki285: Advanced the Wikibase item ID counter on domainswiki from 10 to 319518 to avoid collisions with existing items (T16324)
+* 11:15 Waki285: Invalidated UMemory's Wikibase property-info cache for P1 and the property-info table after rebuilding (T15864 )
+* 11:12 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php /srv/mediawiki/1.46/extensions/Wikibase/repo/maintenance/rebuildPropertyInfo --wiki=umemorywiki --rebuild-all --force (END - exit=0) (T15864)
+* 08:57 Waki285: Purge content model cache
+* 08:43 Waki285: Restored missing content model mappings on apieroquetwiki (2,3,4) and reloaded the content model cache
+* 07:21 Waki285: Re-registered 98 imported source pages for translation on moddedminecraftwiki and verified that existing translation revision IDs were unchanged (T16043)
+* 06:58 Waki285: Re-registered 25 imported source pages for translation on moddedminecraftwiki and verified that existing translation revision IDs were unchanged (T16043)
+* 06:54 Waki285: Re-registered five imported source pages for translation on moddedminecraftwiki and verified that their existing translation revision IDs were unchanged (T16043)
+* 06:34 Waki285: Added the Translate ready tag for Tank revision 67070 on moddedminecraftwiki for a one-page recovery test (T16043)
+* 06:18 Waki285: Updated the Wikibase site entry for inochiwiki (site_id 7556) to use [https://wiki.order.life](https://wiki.order.life) (T16540)
+* 06:12 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php ManageWiki:ResetWikiCaches --wiki=csydeswiki (END - exit=0) (T15567)
+* 06:11 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php ManageWiki:ModifyGroupPermissions --wiki=csydeswiki --group=checkuser-temporary-account-viewer --delete (END - exit=0) (T15567)
+* 06:09 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php ManageWiki:ResetWikiCaches --wiki=csydeswiki (END - exit=0) (T15568)
+* 06:05 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php ManageWiki:DeleteNamespace --wiki=csydeswiki --id=275 --newNamespace=1 (END - exit=0) (T15568)
+* 06:05 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php ManageWiki:DeleteNamespace --wiki=csydeswiki --id=274 --newNamespace=0 (END - exit=0) (T15568)
+* 05:57 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=e18cloudversewiki --new=eldoeightwiki --user=Waki285 --rename (END - exit=0) (T16636)
+* 03:06 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=ultimateroomsspawnerwiki --new=roomsinterdimensionalcollisionwiki --user=Waki285 --rename (END - exit=0) (T16638)
+* 03:04 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=ultimateroomsspawnerwiki --new=roomsinterdimensionalcollisionwiki --user=Waki285 (END - exit=0) (T16638)
+* 03:02 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=e18cloudversewiki --new=eldoeightwiki --user=Waki285 (END - exit=0) (T16636)
+* 02:54 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=warhammercompendiumwiki --new=scriptoriumwiki --user=Waki285 --rename (END - exit=1) (T16621)
+* 02:54 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=warhammercompendiumwiki --new=scriptoriumwiki --user=Waki285 (END - exit=0) (T16621)
+* 02:47 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php CreateWiki:SetContainersAccess --wiki=apieroquetwiki (END - exit=0) (T16616)
+* 02:47 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:ResetWiki --wiki=loginwiki --dbname=apieroquetwiki --requester=Mossissleepy (END - exit=0) (T16616)
+
 ## 2026-11-27 
 
 * 06:17 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php CreateWiki:SetContainersAccess --wiki=astrohaulerzwiki (END - exit=0) (T16615)
