@@ -4,6 +4,101 @@ title: Tech:Server admin log/2026-11
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-11-29 
+
+* 23:58 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=schiziodshotgunrobloxwiki --new=unaffiliatednightmarewiki --user=Waki285 (END - exit=0) (T16651)
+* 08:30 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=tsumiversewiki --new=74ocwiki --user=Waki285 --rename (END - exit=0) (T16647)
+* 08:13 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=tsumiversewiki --new=74ocwiki --user=Waki285 (END - exit=0) (T16647)
+* 08:11 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=residualresearchwiki --new=residualwiki --user=Waki285 --rename (END - exit=0) (T16641)
+* 08:09 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=residualresearchwiki --new=residualwiki --user=Waki285 (END - exit=0) (T16641)
+* 03:54 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject211: login.defs and passwd
+* 03:54 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject181: login.defs and passwd
+* 03:54 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject191: login.defs and passwd
+* 03:53 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject201: login.defs and passwd
+* 03:53 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftproxy171: login.defs and passwd
+* 03:53 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftproxy161: login.defs and passwd
+* 03:52 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject161: login.defs and passwd
+* 03:52 MirahezeLSBot: [void@puppet181] Upgraded packages on test151: login.defs and passwd
+* 03:52 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject171: login.defs and passwd
+* 03:51 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftac171: login.defs and passwd
+* 03:51 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject151: login.defs and passwd
+* 03:51 MirahezeLSBot: [void@puppet181] Upgraded packages on speedscope211: login.defs and passwd
+* 03:50 MirahezeLSBot: [void@puppet181] Upgraded packages on os202: login.defs and passwd
+* 03:50 MirahezeLSBot: [void@puppet181] Upgraded packages on rdb191: login.defs and passwd
+* 03:50 MirahezeLSBot: [void@puppet181] Upgraded packages on os162: login.defs and passwd
+* 03:49 MirahezeLSBot: [void@puppet181] Upgraded packages on puppet181: login.defs and passwd
+* 03:49 MirahezeLSBot: [void@puppet181] Upgraded packages on os201: login.defs and passwd
+* 03:49 MirahezeLSBot: [void@puppet181] Upgraded packages on reports171: login.defs and passwd
+* 03:48 MirahezeLSBot: [void@puppet181] Upgraded packages on os191: login.defs and passwd
+* 03:48 MirahezeLSBot: [void@puppet181] Upgraded packages on os151: login.defs and passwd
+* 03:48 MirahezeLSBot: [void@puppet181] Upgraded packages on phorge171: login.defs and passwd
+* 03:47 MirahezeLSBot: [void@puppet181] Upgraded packages on mw212: login.defs and passwd
+* 03:47 MirahezeLSBot: [void@puppet181] Upgraded packages on prometheus151: login.defs and passwd
+* 03:47 MirahezeLSBot: [void@puppet181] Upgraded packages on os161: login.defs and passwd
+* 03:46 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask181: login.defs and passwd
+* 03:46 MirahezeLSBot: [void@puppet181] Upgraded packages on mw211: login.defs and passwd
+* 03:46 MirahezeLSBot: [void@puppet181] Upgraded packages on mw213: login.defs and passwd
+* 03:45 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask161: login.defs and passwd
+* 03:45 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask151: login.defs and passwd
+* 03:45 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask171: login.defs and passwd
+* 03:44 MirahezeLSBot: [void@puppet181] Upgraded packages on ns1: login.defs and passwd
+* 03:44 MirahezeLSBot: [void@puppet181] Upgraded packages on mw201: login.defs and passwd
+* 03:44 MirahezeLSBot: [void@puppet181] Upgraded packages on mw192: login.defs and passwd
+* 03:43 MirahezeLSBot: [void@puppet181] Upgraded packages on ns2: login.defs and passwd
+* 03:43 MirahezeLSBot: [void@puppet181] Upgraded packages on mw202: login.defs and passwd
+* 03:43 MirahezeLSBot: [void@puppet181] Upgraded packages on mw203: login.defs and passwd
+* 03:42 MirahezeLSBot: [void@puppet181] Upgraded packages on mw193: login.defs and passwd
+* 03:42 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo151: login.defs and passwd
+* 03:42 MirahezeLSBot: [void@puppet181] Upgraded packages on mem191: login.defs and passwd
+* 03:41 MirahezeLSBot: [void@puppet181] Upgraded packages on mw153: login.defs and passwd
+* 03:41 MirahezeLSBot: [void@puppet181] Upgraded packages on mw191: login.defs and passwd
+* 03:41 MirahezeLSBot: [void@puppet181] Upgraded packages on mw183: login.defs and passwd
+* 03:40 MirahezeLSBot: [void@puppet181] Upgraded packages on mw182: login.defs and passwd
+* 03:40 MirahezeLSBot: [void@puppet181] Upgraded packages on mw181: login.defs and passwd
+* 03:40 MirahezeLSBot: [void@puppet181] Upgraded packages on mw163: login.defs and passwd
+* 03:39 MirahezeLSBot: [void@puppet181] Upgraded packages on mw162: login.defs and passwd
+* 03:39 MirahezeLSBot: [void@puppet181] Upgraded packages on mw171: login.defs and passwd
+* 03:39 MirahezeLSBot: [void@puppet181] Upgraded packages on mw173: login.defs and passwd
+* 03:38 MirahezeLSBot: [void@puppet181] Upgraded packages on mw172: login.defs and passwd
+* 03:38 MirahezeLSBot: [void@puppet181] Upgraded packages on mw161: login.defs and passwd
+* 03:38 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo211: login.defs and passwd
+* 03:37 MirahezeLSBot: [void@puppet181] Upgraded packages on mw151: login.defs and passwd
+* 03:37 MirahezeLSBot: [void@puppet181] Upgraded packages on mon181: login.defs and passwd
+* 03:37 MirahezeLSBot: [void@puppet181] Upgraded packages on mem201: login.defs and passwd
+* 03:36 MirahezeLSBot: [void@puppet181] Upgraded packages on mw152: login.defs and passwd
+* 03:36 MirahezeLSBot: [void@puppet181] Upgraded packages on mem151: login.defs and passwd
+* 03:36 MirahezeLSBot: [void@puppet181] Upgraded packages on mem161: login.defs and passwd
+* 03:35 MirahezeLSBot: [void@puppet181] Upgraded packages on kafka182: login.defs and passwd
+* 03:35 MirahezeLSBot: [void@puppet181] Upgraded packages on llm191: login.defs and passwd
+* 03:35 MirahezeLSBot: [void@puppet181] Upgraded packages on graylog161: login.defs and passwd
+* 03:34 MirahezeLSBot: [void@puppet181] Upgraded packages on ldap171: login.defs and passwd
+* 03:34 MirahezeLSBot: [void@puppet181] Upgraded packages on mattermost2: login.defs and passwd
+* 03:34 MirahezeLSBot: [void@puppet181] Upgraded packages on db192: login.defs and passwd
+* 03:34 MirahezeLSBot: [void@puppet181] Upgraded packages on cp191: login.defs and passwd
+* 03:33 MirahezeLSBot: [void@puppet181] Upgraded packages on db181: login.defs and passwd
+* 03:33 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud20: login.defs, passwd, uidmap, and libsubid5
+* 03:33 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud21: login.defs, passwd, uidmap, and libsubid5
+* 03:32 MirahezeLSBot: [void@puppet181] Upgraded packages on cp161: login.defs and passwd
+* 03:32 MirahezeLSBot: [void@puppet181] Upgraded packages on db171: login.defs and passwd
+* 03:31 MirahezeLSBot: [void@puppet181] Upgraded packages on eventgate182: login.defs and passwd
+* 03:31 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud19: login.defs, passwd, uidmap, and libsubid5
+* 03:31 MirahezeLSBot: [void@puppet181] Upgraded packages on db193: login.defs and passwd
+* 03:31 MirahezeLSBot: [void@puppet181] Upgraded packages on db201: login.defs and passwd
+* 03:30 MirahezeLSBot: [void@puppet181] Upgraded packages on cp201: login.defs and passwd
+* 03:30 MirahezeLSBot: [void@puppet181] Upgraded packages on db182: login.defs and passwd
+* 03:30 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud15: login.defs, passwd, uidmap, and libsubid5
+* 03:29 MirahezeLSBot: [void@puppet181] Upgraded packages on bast181: login.defs and passwd
+* 03:29 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud18: login.defs, passwd, uidmap, and libsubid5
+* 03:29 MirahezeLSBot: [void@puppet181] Upgraded packages on db151: login.defs and passwd
+* 03:28 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud16: login.defs, passwd, uidmap, and libsubid5
+* 03:28 MirahezeLSBot: [void@puppet181] Upgraded packages on db172: login.defs and passwd
+* 03:28 MirahezeLSBot: [void@puppet181] Upgraded packages on db161: login.defs and passwd
+* 03:27 MirahezeLSBot: [void@puppet181] Upgraded packages on bast161: login.defs and passwd
+* 03:27 MirahezeLSBot: [void@puppet181] Upgraded packages on cp171: login.defs and passwd
+* 03:27 MirahezeLSBot: [void@puppet181] Upgraded packages on bots171: login.defs and passwd
+* 03:27 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud17: login.defs, passwd, uidmap, and libsubid5
+* 03:26 MirahezeLSBot: [void@puppet181] Upgraded packages on changeprop202: login.defs and passwd
+
 ## 2026-11-28 
 
 * 12:29 Waki285: Corrected local edit counts for three users on newthreekingdomswiki to include archived revisions, then recalculated global edit counts for the five affected users (T16309)
