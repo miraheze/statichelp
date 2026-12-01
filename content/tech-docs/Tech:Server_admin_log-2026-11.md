@@ -4,6 +4,94 @@ title: Tech:Server admin log/2026-11
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-11-30 
+
+* 23:07 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'l10n': True, 'versions': 'all'} to all - SUCCESS in 253s
+* 23:03 MirahezeLSBot: [universalomega@test151] finished deploy of {'l10n': True, 'versions': '1.47'} to test151 - SUCCESS in 30s
+* 23:02 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'l10n': True, 'versions': 'all'} to all
+* 23:02 MirahezeLSBot: [universalomega@test151] Starting deploy of {'l10n': True, 'versions': '1.47'} to test151
+* 23:01 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 33s
+* 23:00 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 22:59 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 22:59 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 22:59 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 22:59 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 22:58 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all - SUCCESS in 95s
+* 22:57 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all
+* 22:56 MirahezeLSBot: [universalomega@mwtask181] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 22:56 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all
+* 22:55 MirahezeLSBot: [universalomega@test151] finished deploy of {'force': True, 'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'RequestImport', 'debug': True} to test151 - SUCCESS in 8s
+* 22:55 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force': True, 'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'RequestImport', 'debug': True} to test151
+* 22:54 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 22:54 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force': True, 'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'RequestImport', 'debug': True} to test151
+* 22:53 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 22:53 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force': True, 'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'RequestImport', 'debug': True} to test151
+* 22:52 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 22:52 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force': True, 'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'RequestImport', 'debug': True} to test151
+* 22:52 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 22:52 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'RequestImport', 'debug': True} to test151
+* 21:38 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 119s
+* 21:36 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 21:36 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all - SUCCESS in 122s
+* 21:36 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 21:36 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 21:34 MirahezeLSBot: [universalomega@test151] finished deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151 - SUCCESS in 8s
+* 21:34 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151
+* 21:34 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all
+* 21:30 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'l10n': True, 'versions': 'all'} to all - SUCCESS in 275s
+* 21:26 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'l10n': True, 'versions': 'all'} to all
+* 21:25 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all - SUCCESS in 101s
+* 21:25 MirahezeLSBot: [universalomega@test151] finished deploy of {'l10n': True, 'versions': '1.47'} to test151 - SUCCESS in 8s
+* 21:24 MirahezeLSBot: [universalomega@test151] Starting deploy of {'l10n': True, 'versions': '1.47'} to test151
+* 21:24 MirahezeLSBot: [universalomega@test151] finished deploy of {'l10n': True, 'versions': '1.47'} to test151 - SUCCESS in 32s
+* 21:23 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all
+* 21:23 MirahezeLSBot: [universalomega@test151] Starting deploy of {'l10n': True, 'versions': '1.47'} to test151
+* 21:23 MirahezeLSBot: [universalomega@test151] finished deploy of {'l10n': True, 'versions': '1.47'} to test151 - SUCCESS in 39s
+* 21:22 MirahezeLSBot: [universalomega@test151] Starting deploy of {'l10n': True, 'versions': '1.47'} to test151
+* 21:21 MirahezeLSBot: [universalomega@test151] finished deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151 - SUCCESS in 10s
+* 21:21 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151
+* 21:04 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'force': True, 'versions': 'all', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic']} to all - SUCCESS in 77s
+* 21:03 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'force': True, 'versions': 'all', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic']} to all
+* 21:03 MirahezeLSBot: [universalomega@test151] finished deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic'], 'debug': True} to test151 - SUCCESS in 10s
+* 21:02 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic'], 'debug': True} to test151
+* 20:49 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all - SUCCESS in 85s
+* 20:48 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all
+* 20:48 MirahezeLSBot: [universalomega@test151] finished deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151 - SUCCESS in 9s
+* 20:48 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151
+* 20:39 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all - SUCCESS in 88s
+* 20:37 MirahezeLSBot: [universalomega@test151] finished deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151 - SUCCESS in 9s
+* 20:37 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151
+* 20:37 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all
+* 20:32 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all - SUCCESS in 89s
+* 20:31 MirahezeLSBot: [universalomega@test151] finished deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151 - SUCCESS in 8s
+* 20:30 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151
+* 20:30 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all
+* 20:27 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'l10n': True, 'versions': 'all'} to all - SUCCESS in 84s
+* 20:25 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'l10n': True, 'versions': 'all'} to all
+* 20:25 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all - SUCCESS in 94s
+* 20:24 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'ImportDump'} to all
+* 20:23 MirahezeLSBot: [universalomega@test151] finished deploy of {'l10n': True, 'versions': '1.47'} to test151 - SUCCESS in 8s
+* 20:23 MirahezeLSBot: [universalomega@test151] Starting deploy of {'l10n': True, 'versions': '1.47'} to test151
+* 20:23 MirahezeLSBot: [universalomega@test151] finished deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151 - SUCCESS in 9s
+* 20:23 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': 'ImportDump', 'debug': True} to test151
+* 20:07 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'l10n': True, 'versions': 'all'} to all - SUCCESS in 120s
+* 20:05 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'l10n': True, 'versions': 'all'} to all
+* 20:05 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'force': True, 'versions': 'all', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic']} to all - SUCCESS in 87s
+* 20:03 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'force': True, 'versions': 'all', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic']} to all
+* 20:03 MirahezeLSBot: [universalomega@test151] finished deploy of {'l10n': True, 'versions': '1.47'} to test151 - SUCCESS in 16s
+* 20:02 MirahezeLSBot: [universalomega@test151] Starting deploy of {'l10n': True, 'versions': '1.47'} to test151
+* 20:02 MirahezeLSBot: [universalomega@test151] finished deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic'], 'debug': True} to test151 - SUCCESS in 11s
+* 20:02 MirahezeLSBot: [universalomega@test151] Starting deploy of {'force_upgrade': True, 'versions': '1.47', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic'], 'debug': True} to test151
+* 20:01 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 20:01 MirahezeLSBot: [universalomega@test151] Starting deploy of {'versions': '1.47', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic'], 'debug': True} to test151
+* 20:01 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 20:01 MirahezeLSBot: [universalomega@test151] Starting deploy of {'versions': '1.47', 'upgrade_extensions': ['ImportDump', 'MirahezeMagic']} to test151
+* 08:26 Waki285: Changed the import prefix from fandom:community> to fandom:xyy> for actors 203, 227, 285, 286, and 241 on xyywiki (T14418)
+* 08:23 Waki285: Renamed actor 342 on xyywiki from admintools>SpikeToronto to fandom:community>SpikeToronto (T14418)
+* 07:56 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'config': True} to all - SUCCESS in 31s
+* 07:56 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'config': True} to all
+* 00:00 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=schiziodshotgunrobloxwiki --new=unaffiliatednightmarewiki --user=Waki285 --rename (END - exit=0) (T16651)
+
 ## 2026-11-29 
 
 * 23:58 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=schiziodshotgunrobloxwiki --new=unaffiliatednightmarewiki --user=Waki285 (END - exit=0) (T16651)
