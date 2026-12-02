@@ -5,6 +5,7 @@ title: "Tech:Noticeboard/Request for feedback: changes to default MediaWiki sett
 This is a follow-up to [Tech:Noticeboard/Request for feedback: changes to default MediaWiki settings](/tech-docs/technoticeboard-request_for_feedback_changes_to_default_mediawiki_settings). I am proposing several more changes to Miraheze's default MediaWiki configuration, and members of the community are welcome to propose additional changes as well. This page will gather community feedback for the Technology Team's consideration. Proposals that are well-received by both the community and the Tech Team will be actioned. [PetraMagna](https://meta.miraheze.org/wiki/User:PetraMagna) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna)) 00:31, 14 October 2026 (UTC)
     The draft is finalized and voting can start. [PetraMagna](https://meta.miraheze.org/wiki/User:PetraMagna) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna)) 06:24, 16 October 2026 (UTC)
 __NEWSECTIONLINK__
+
 ## Proposal 1: enable syntax highlighting by default 
 
 **[CodeMirror](https://meta.miraheze.org/wiki/mw:Extension:CodeMirror)** is already a default extension, but its syntax highlighting feature is turned off until the user clicks the highlighter button in the editor toolbar. Syntax highlighting makes templates, links, and unclosed tags much easier to spot. It also comes with auto-completion which saves a lot of time looking up template titles and parser function names.
@@ -43,6 +44,7 @@ Please discuss enabling this option only for new wikis. [PetraMagna](https://met
  `{{ {{abstain}} }}` per above comments on this proposal. - [<span style="color:#a25ac9">Sakurababochka</span>](https://meta.miraheze.org/wiki/User:Sakurababochka) ([<span style="color:#75c9af">talk</span>](https://meta.miraheze.org/wiki/Usertalk:Sakurababochka)) 08:18, 16 October 2026 (UTC)
  `{{ {{Support}} }}` only for new wikis. I am of the opinion that it would be needlessly disruptive otherwise. - [JaneBuzJane](https://meta.miraheze.org/wiki/User:JaneBuzJane) ([talk](https://meta.miraheze.org/wiki/User_talk:JaneBuzJane)) 13:48, 18 October 2026 (UTC)
  `{{ {{abstain}} }}` I would support this only after the slow autocompletion bug is fixed for admins (so after 1.47, if it's decided not to backport the bugfix). Most smaller wikis are edited largely by admins, and the slowness of the autocompletion in syntax highlighting is basically the entire reason I choose not to use it. It's also a fairly easy thing to turn on (just one click), so I don't see any real need to make it default, honestly. [Emiliers](https://meta.miraheze.org/wiki/User:Emiliers) ([talk](https://meta.miraheze.org/wiki/User_talk:Emiliers)) 12:32, 7 November 2026 (UTC)
+ `{{ {{weak support}} }}`, as per points stated above. I prefer syntax highlighting but it also occasionally makes my eyes go crazy for some reason... [Potatoes-1234](https://meta.miraheze.org/wiki/User:Potatoes-1234) ([talk](https://meta.miraheze.org/wiki/User_talk:Potatoes-1234)) 14:00, 1 December 2026 (UTC)
 
 ## Proposal 2: enable edit recovery by default 
 
