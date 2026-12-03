@@ -4,6 +4,49 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-02 
+
+* 18:55 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'versions': '1.47', 'upgrade_skins': 'Splash'} to all - SUCCESS in 47s
+* 18:55 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'versions': '1.47', 'upgrade_skins': 'Splash'} to all
+* 16:30 MirahezeLSBot: [petramagna@test151] finished deploy of {'folders': '1.47/skins/Splash'} to test151 - SUCCESS in 0s (T16663)
+* 16:30 MirahezeLSBot: [petramagna@test151] Starting deploy of {'folders': '1.47/skins/Splash'} to test151 (T16663)
+* 16:09 MirahezeLSBot: [petramagna@test151] finished deploy of {'folders': '1.47/skins/apex'} to test151 - SUCCESS in 0s (T16665)
+* 16:09 MirahezeLSBot: [petramagna@test151] Starting deploy of {'folders': '1.47/skins/apex'} to test151 (T16665)
+* 15:18 MirahezeLSBot: [reception@mwtask181] finished deploy of {'l10n': True, 'versions': '1.46', 'upgrade_extensions': 'MirahezeMagic'} to all - SUCCESS in 63s
+* 15:16 MirahezeLSBot: [reception@mwtask181] Starting deploy of {'l10n': True, 'versions': '1.46', 'upgrade_extensions': 'MirahezeMagic'} to all
+* 15:06 MirahezeLSBot: [reception@mwtask181] finished deploy of {'pull': 'config', 'config': True, 'world': True, 'l10n': True, 'versions': '1.46'} to all - SUCCESS in 353s
+* 15:00 MirahezeLSBot: [reception@mwtask181] Starting deploy of {'pull': 'config', 'config': True, 'world': True, 'l10n': True, 'versions': '1.46'} to all
+* 13:47 Reception123: run delbackups on mwtask171 (bash ./delbackups.sh /home/reception/tobedeleted02122026.txt /srv/mediawiki/w/maintenance/dumpBackup.php)
+* 13:44 MirahezeLSBot: [reception@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php CreateWiki:DeleteWikis --wiki=loginwiki DRY_RUN (END - exit=0)
+* 13:42 MirahezeLSBot: [petramagna@mwtask171] Finished import for shiningnikkiwiki (XML: ./shiningnikki_pages_full.xml; Images: None) (END - exit=0)
+* 13:42 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php initSiteStats --wiki=shiningnikkiwiki --update (END - exit=0)
+* 13:42 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php initSiteStats --wiki=shiningnikkiwiki --update (START)
+* 13:42 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php initEditCount --wiki=shiningnikkiwiki (END - exit=0)
+* 13:42 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php initEditCount --wiki=shiningnikkiwiki (START)
+* 13:42 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php rebuildall --wiki=shiningnikkiwiki (END - exit=0)
+* 09:48 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php rebuildall --wiki=shiningnikkiwiki (START)
+* 09:48 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php importDump --wiki=shiningnikkiwiki --no-updates --username-prefix=wikia:shining-nikki -- ./shiningnikki_pages_full.xml (END - exit=0)
+* 09:01 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php importDump --wiki=shiningnikkiwiki --no-updates --username-prefix=wikia:shining-nikki -- ./shiningnikki_pages_full.xml (START)
+* 09:01 MirahezeLSBot: [petramagna@mwtask171] Starting import for shiningnikkiwiki (XML: ./shiningnikki_pages_full.xml; Images: None) (START)
+* 09:00 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php deleteBatch --wiki=shiningnikkiwiki ./pages.txt --r=T16657 (END - exit=0; time=112s)
+* 08:58 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php deleteBatch --wiki=shiningnikkiwiki ./pages.txt --r=T16657 (START)
+* 08:56 MirahezeLSBot: [petramagna@mwtask171] Finished import for shiningnikkiwiki (XML: ./shiningnikki_pages_full.xml; Images: None) (END - exit=-2)
+* 08:56 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php importDump --wiki=shiningnikkiwiki --no-updates -- ./shiningnikki_pages_full.xml (END - exit=-2)
+* 08:54 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php importDump --wiki=shiningnikkiwiki --no-updates -- ./shiningnikki_pages_full.xml (START)
+* 08:54 MirahezeLSBot: [petramagna@mwtask171] Starting import for shiningnikkiwiki (XML: ./shiningnikki_pages_full.xml; Images: None) (START)
+* 08:48 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php deleteBatch --wiki=shiningnikkiwiki ./pages.txt --r=T16657 (END - exit=0; time=412s)
+* 08:41 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php deleteBatch --wiki=shiningnikkiwiki ./pages.txt --r=T16657 (START)
+* 08:34 MirahezeLSBot: [petramagna@mwtask171] Finished import for shiningnikkiwiki (XML: filtered.xml; Images: None) (END - exit=-2)
+* 08:34 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php importDump --wiki=shiningnikkiwiki --no-updates -- filtered.xml (END - exit=-2)
+* 08:26 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php importDump --wiki=shiningnikkiwiki --no-updates -- filtered.xml (START)
+* 08:26 MirahezeLSBot: [petramagna@mwtask171] Starting import for shiningnikkiwiki (XML: filtered.xml; Images: None) (START)
+* 07:12 MirahezeLSBot: [petramagna@mwtask171] Finished import for shiningnikkiwiki (XML: wikia_pages_full.xml; Images: None) (END - exit=-2)
+* 07:12 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php importDump --wiki=shiningnikkiwiki --no-updates -- wikia_pages_full.xml (END - exit=-2)
+* 06:56 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php importDump --wiki=shiningnikkiwiki --no-updates -- wikia_pages_full.xml (START)
+* 06:56 MirahezeLSBot: [petramagna@mwtask171] Starting import for shiningnikkiwiki (XML: wikia_pages_full.xml; Images: None) (START)
+* 06:20 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all - SUCCESS in 103s
+* 06:18 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all
+
 ## 2026-12-01 
 
 * 23:37 MirahezeLSBot: [somerandomdeveloper@mwtask181] finished deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': 'Timeline'} to all - SUCCESS in 96s

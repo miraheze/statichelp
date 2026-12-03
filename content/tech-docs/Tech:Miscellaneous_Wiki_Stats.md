@@ -21,7 +21,7 @@ Other statistics can be found on [this page](https://meta.miraheze.org/wiki/User
 | + |
 | Month | Approved | Declined | Abandoned | Total requests | % approved | AI approved | % AI approved |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| November 2026 (*partial)* | 1436 | 285 | 218 | 2076 | | 1142 | 54.98% |
+| November 2026 (*partial)* | 1707 | 331 | 316 | 2425 | 70% | 1337 | 55.13% |
 | October 2026 | 1703 | 391 | 410 | 2506 | 68% | 1320 | 52.67% |
 | September 2026 | 1715 | 310 | 377 | 2403 | 71% | 1263 | 52.56% |
 | August 2026 | 1914 | 347 | 380 | 2698 | 71% | 1291 | 47.85% |
@@ -52,13 +52,13 @@ Other statistics can be found on [this page](https://meta.miraheze.org/wiki/User
 ## Raw wiki creation data 
 
 First, let's see how many wiki requests there were at the time I collected the data.
-**Date collected: 27 July 2026** (Reception123)
+**Date collected: 2 December 2026** (Reception123)
 ```
 MariaDB [metawiki]> SELECT COUNT(*) FROM cw_requests;
 +----------+
 | COUNT(*) |
 +----------+
-|    86796 |
+|    97289 |
 +----------+
 ```
 
@@ -144,24 +144,24 @@ MariaDB [metawiki]> select actor_name, count(*) as count from logging join actor
 +-----------------------------------------------+-------+
 | actor_name                                    | count |
 +-----------------------------------------------+-------+
-| CreateWiki AI                                 | 17327 |
+| CreateWiki AI                                 | 22795 |
 | MirahezeGDPR 2a5b022c87c3a6a1efb338a29bca2ba2 |  6014 |
-| Jph2                                          |  3902 |
-| Reception123                                  |  3862 |
-| NotAracham                                    |  3707 |
+| Jph2                                          |  3930 |
+| NotAracham                                    |  3929 |
+| Reception123                                  |  3864 |
+| Arawynn                                       |  3143 |
 | DarkMatterMan4500                             |  2577 |
 | Agent Isai                                    |  2087 |
 | Rodejong                                      |  2076 |
 | Doug                                          |  1887 |
 | Subwayfares                                   |  1877 |
-| Arawynn                                       |  1752 |
 | Void                                          |  1737 |
 | é–‹æ‹“è€…                                     |  1411 |
-| Chrs                                          |  1310 |
+| Chrs                                          |  1335 |
+| Waki285                                       |  1182 |
 | Redmin                                        |  1161 |
-| Waki285                                       |  1076 |
 | MirahezeGDPR ed559456ed959f58dfc14364b317b1b8 |   726 |
-| Zppix                                         |   623 |
+| Zppix                                         |   624 |
 | Raidarr                                       |   598 |
 | BrandonWM                                     |   523 |
 | Examknow                                      |   517 |
@@ -186,54 +186,56 @@ MariaDB [metawiki]> select actor_name, count(*) as count from logging join actor
 | Ratekreel                                     |    97 |
 | HeartsDo                                      |    94 |
 | HispanoBOT                                    |    93 |
+| Sakurababochka                                |    87 |
 | NDKilla                                       |    84 |
 | Bonnedav                                      |    76 |
 | Cmg                                           |    75 |
-| Pisces                                        |    63 |
 | Sau226                                        |    63 |
+| Pisces                                        |    63 |
+| Zeus                                          |    62 |
 | Centrist16                                    |    52 |
 | Megacane                                      |    51 |
-| Zeus                                          |    47 |
-| Cy                                            |    44 |
+| PixDeVl                                       |    46 |
 | Bongo Cat                                     |    44 |
+| Cy                                            |    44 |
 | Universal Omega                               |    43 |
-| PixDeVl                                       |    43 |
+| Amanda Uranium-Explosion                      |    42 |
 | 1108-Kiju                                     |    41 |
 | Sario528                                      |    34 |
+| Aeywoo                                        |    33 |
 | Lawrence-Prairies                             |    27 |
 | CircleyDoesExtracter                          |    26 |
 | LegoMaster                                    |    26 |
-| Aeywoo                                        |    25 |
 | GDPRAccount                                   |    25 |
 | SleepyMode                                    |    24 |
 | Gustave London                                |    22 |
 | OrangeStar                                    |    21 |
 | Furricane                                     |    20 |
-| Samuel                                        |    17 |
 | Fungster                                      |    17 |
+| Samuel                                        |    17 |
 | ã‚·ãƒ¥ãƒ´ã‚¡ãƒ«ãƒ„                            |    16 |
+| Pkbwcgs                                       |    14 |
 | Bunnypranav                                   |    14 |
 | Corey                                         |    14 |
-| Pkbwcgs                                       |    14 |
 | XOF                                           |    12 |
+| Wolf                                          |    11 |
 | CoolieCoolster                                |    11 |
 | Sammy                                         |    11 |
-| Wolf                                          |    11 |
 | OlegCinema                                    |    10 |
+| PetraMagna (Miraheze)                         |     8 |
 | Eduaddad                                      |     7 |
 | TheresNoTime                                  |     6 |
-| PetraMagna (Miraheze)                         |     5 |
 | ãã‚‰ãŸã“                                  |     5 |
 | Alex (Miraheze)                               |     5 |
 | Avengium                                      |     4 |
-| Integer                                       |     3 |
 | CreateWiki Extension                          |     3 |
-| SomeRandomDeveloper (Miraheze)                |     1 |
+| Integer                                       |     3 |
 | Labster                                       |     1 |
-| TheWWRNerdGuy (Miraheze)                      |     1 |
+| Jenny (Miraheze)                              |     1 |
 | Example4                                      |     1 |
+| SomeRandomDeveloper (Miraheze)                |     1 |
 +-----------------------------------------------+-------+
-88 rows in set (0.464 sec)
+90 rows in set (0.619 sec)
 ```
 
 #### For wikis created between 2024-2026
@@ -245,73 +247,77 @@ select actor_name, count(*) as count from logging join actor on actor_id = log_a
 +-----------------------------------------------+-------+
 | actor_name                                    | count |
 +-----------------------------------------------+-------+
-| CreateWiki AI                                 | 17327 |
-| NotAracham                                    |  2638 |
-| Jph2                                          |  2573 |
+| CreateWiki AI                                 | 22795 |
+| Arawynn                                       |  3143 |
+| NotAracham                                    |  2860 |
+| Jph2                                          |  2601 |
 | Rodejong                                      |  2076 |
 | Subwayfares                                   |  1877 |
-| Arawynn                                       |  1752 |
-| Reception123                                  |  1544 |
-| Waki285                                       |  1044 |
+| Reception123                                  |  1546 |
+| Waki285                                       |  1150 |
 | MirahezeGDPR 2a5b022c87c3a6a1efb338a29bca2ba2 |   619 |
 | BrandonWM                                     |   523 |
-| Chrs                                          |   463 |
+| Chrs                                          |   488 |
 | Redmin                                        |   249 |
 | Agent Isai                                    |   118 |
 | Raidarr                                       |   100 |
+| Sakurababochka                                |    87 |
 | Pisces                                        |    63 |
-| Zeus                                          |    47 |
+| Zeus                                          |    62 |
+| PixDeVl                                       |    46 |
 | Universal Omega                               |    43 |
-| PixDeVl                                       |    43 |
+| Amanda Uranium-Explosion                      |    42 |
 | 1108-Kiju                                     |    41 |
-| Aeywoo                                        |    25 |
+| Aeywoo                                        |    33 |
 | OrangeStar                                    |    21 |
 | Bunnypranav                                   |    14 |
-| Zppix                                         |     8 |
-| PetraMagna (Miraheze)                         |     5 |
+| Zppix                                         |     9 |
+| PetraMagna (Miraheze)                         |     8 |
 | Alex (Miraheze)                               |     5 |
 | CreateWiki Extension                          |     3 |
+| Jenny (Miraheze)                              |     1 |
 | SomeRandomDeveloper (Miraheze)                |     1 |
-| TheWWRNerdGuy (Miraheze)                      |     1 |
 +-----------------------------------------------+-------+
-28 rows in set (0.208 sec)
+30 rows in set (0.246 sec)
 ```
 
 #### For wikis declined between 2024-2026
 
-NOTE: **Prior to 2 April 2024, decline was generally used instead of 'needs more details'**
+NOTE: **Prior to 2 April 2024, decline was generally used instead of 'needs more details' or 'abandoned**
 ```
 MariaDB [metawiki]> select actor_name, count(*) as count from logging join actor on actor_id = log_actor where log_type = 'farmer' and log_action = 'requestdecline' and LEFT(log_timestamp,4) BETWEEN '2024' AND '2026' group by log_actor order by count desc;
 
 +-----------------------------------------------+-------+
 | actor_name                                    | count |
 +-----------------------------------------------+-------+
-| Jph2                                          |  7388 |
+| Jph2                                          |  7479 |
 | Rodejong                                      |  3561 |
-| CreateWiki AI                                 |  1622 |
-| NotAracham                                    |  1107 |
-| Arawynn                                       |   554 |
-| Waki285                                       |   357 |
-| BrandonWM                                     |   338 |
+| CreateWiki AI                                 |  2270 |
+| NotAracham                                    |  1195 |
+| Arawynn                                       |  1170 |
+| Waki285                                       |   407 |
+| BrandonWM                                     |   339 |
 | Redmin                                        |   230 |
-| Reception123                                  |   185 |
+| Reception123                                  |   186 |
 | MirahezeGDPR 2a5b022c87c3a6a1efb338a29bca2ba2 |   181 |
-| Zeus                                          |   114 |
-| Chrs                                          |    89 |
+| Amanda Uranium-Explosion                      |   164 |
+| Zeus                                          |   125 |
+| Chrs                                          |    95 |
 | Subwayfares                                   |    83 |
+| Sakurababochka                                |    79 |
 | Agent Isai                                    |    55 |
 | 1108-Kiju                                     |    38 |
 | Pisces                                        |    38 |
-| Raidarr                                       |    32 |
-| Zppix                                         |    30 |
-| PixDeVl                                       |    22 |
-| Aeywoo                                        |    21 |
+| Raidarr                                       |    33 |
+| Zppix                                         |    31 |
+| Aeywoo                                        |    29 |
+| PixDeVl                                       |    23 |
 | Bunnypranav                                   |     7 |
 | OrangeStar                                    |     6 |
 | Skye                                          |     1 |
 | Universal Omega                               |     1 |
 +-----------------------------------------------+-------+
-24 rows in set (0.126 sec)
+26 rows in set (0.157 sec)
 ```
 
 #### For wikis created between 2022-2024
@@ -501,129 +507,139 @@ MariaDB [mhglobal]> SELECT wiki_language, COUNT(*) as COUNT FROM cw_wikis GROUP 
 +---------------+-------+
 | wiki_language | COUNT |
 +---------------+-------+
-| en            | 21651 |
-| es            |   667 |
-| ja            |   660 |
-| ru            |   646 |
-| fr            |   565 |
-| pt-br         |   462 |
-| de            |   386 |
-| zh-cn         |   245 |
-| pl            |   240 |
-| it            |   224 |
-| zh            |   211 |
-| zh-hans       |   202 |
-| ko            |   196 |
-| es-419        |   158 |
-| en-gb         |   142 |
-| id            |   111 |
-| tr            |    99 |
-| vi            |    87 |
-| uk            |    68 |
-| zh-tw         |    58 |
-| nl            |    51 |
-| pt            |    50 |
-| cs            |    49 |
-| he            |    48 |
-| ar            |    38 |
-| zh-hant       |    34 |
-| es-formal     |    30 |
-| fi            |    29 |
-| th            |    28 |
+| en            | 27208 |
+| es            |   900 |
+| ru            |   843 |
+| ja            |   829 |
+| fr            |   686 |
+| pt-br         |   614 |
+| de            |   474 |
+| zh-cn         |   377 |
+| zh            |   324 |
+| zh-hans       |   321 |
+| pl            |   284 |
+| it            |   278 |
+| ko            |   244 |
+| es-419        |   219 |
+| en-gb         |   164 |
+| tr            |   131 |
+| id            |   127 |
+| vi            |   110 |
+| uk            |    85 |
+| zh-tw         |    77 |
+| cs            |    64 |
+| pt            |    62 |
+| nl            |    60 |
+| he            |    54 |
+| ar            |    50 |
+| zh-hant       |    49 |
+| th            |    45 |
+| en-ca         |    37 |
+| es-formal     |    35 |
+| hu            |    33 |
+| fi            |    32 |
+| sv            |    29 |
 | bn            |    28 |
-| hu            |    27 |
-| en-ca         |    26 |
-| sv            |    22 |
-| fa            |    16 |
-| ca            |    16 |
-| de-at         |    15 |
-| no            |    14 |
-| da            |    14 |
-| el            |    13 |
-| ro            |    13 |
-| de-formal     |    11 |
+| ca            |    22 |
+| fa            |    21 |
+| ro            |    18 |
+| de-at         |    17 |
+| no            |    17 |
+| da            |    16 |
+| el            |    15 |
+| de-formal     |    13 |
+| sk            |    11 |
+| de-ch         |    10 |
+| zh-hk         |    10 |
 | lt            |     9 |
-| de-ch         |     9 |
-| sk            |     8 |
-| bg            |     7 |
-| zh-hk         |     6 |
-| et            |     6 |
-| nb            |     5 |
-| ms            |     4 |
-| hr            |     4 |
-| hy            |     4 |
+| bg            |     9 |
+| nb            |     7 |
+| et            |     5 |
+| hr            |     5 |
+| be            |     4 |
+| is            |     4 |
+| lv            |     4 |
 | hi            |     4 |
+| hy            |     4 |
+| ms            |     4 |
+| sr            |     4 |
 | ang           |     3 |
-| arz           |     3 |
+| sr-ec         |     3 |
+| ka            |     3 |
+| hu-formal     |     3 |
+| zh-classical  |     3 |
+| ml            |     3 |
+| tl            |     3 |
 | sr-el         |     3 |
-| be            |     3 |
 | frc           |     3 |
 | eo            |     3 |
-| ml            |     3 |
-| ie            |     3 |
-| hu-formal     |     3 |
-| tl            |     3 |
-| gl            |     2 |
-| isv-latn      |     2 |
-| sr            |     2 |
+| nl-informal   |     3 |
+| hak-hans      |     2 |
 | rue           |     2 |
-| az            |     2 |
-| ka            |     2 |
 | my            |     2 |
+| ie            |     2 |
+| isv-latn      |     2 |
+| az            |     2 |
+| acm           |     2 |
+| rsk           |     2 |
+| gl            |     2 |
+| gan-hans      |     2 |
 | la            |     2 |
 | si            |     2 |
-| gan-hans      |     2 |
-| sr-ec         |     2 |
-| is            |     2 |
-| lv            |     2 |
+| arz           |     2 |
 | sl            |     2 |
+| jbo           |     1 |
 | grc           |     1 |
 | crh-cyrl      |     1 |
-| am            |     1 |
-| bar           |     1 |
-| bbc           |     1 |
-| oc            |     1 |
-| sq            |     1 |
-| ia            |     1 |
-| szl           |     1 |
-| tg            |     1 |
-| as            |     1 |
-| rsk           |     1 |
-| nan-hant      |     1 |
+| sw            |     1 |
+| fur           |     1 |
+| zh-my         |     1 |
+| simple        |     1 |
 | bpy           |     1 |
 | lad           |     1 |
 | mrh           |     1 |
-| vmf           |     1 |
-| sah           |     1 |
-| so            |     1 |
-| ta            |     1 |
-| zgh           |     1 |
-| acm           |     1 |
-| frp           |     1 |
-| fur           |     1 |
-| zh-my         |     1 |
+| zh-yue        |     1 |
+| ia            |     1 |
+| szl           |     1 |
+| wa            |     1 |
+| as            |     1 |
+| lfn           |     1 |
+| bs            |     1 |
 | chn           |     1 |
 | syl           |     1 |
 | tok           |     1 |
-| hak-hans      |     1 |
+| oc            |     1 |
+| sq            |     1 |
+| sah           |     1 |
+| so            |     1 |
+| ta            |     1 |
+| kk            |     1 |
+| frp           |     1 |
+| am            |     1 |
+| nan-hant      |     1 |
+| isv           |     1 |
+| ht            |     1 |
+| zh-sg         |     1 |
+| vmf           |     1 |
+| sh-cyrl       |     1 |
 | ab            |     1 |
 | br            |     1 |
-| wa            |     1 |
-| kk            |     1 |
+| ti            |     1 |
+| zgh           |     1 |
+| tg            |     1 |
 | zh-mo         |     1 |
 | gu            |     1 |
 | dtp           |     1 |
-| lfn           |     1 |
-| bs            |     1 |
-| isv           |     1 |
-| ht            |     1 |
+| mn            |     1 |
+| bar           |     1 |
+| bbc           |     1 |
 | fy            |     1 |
-| zh-classical  |     1 |
+| prg           |     1 |
 | kw            |     1 |
 | lzh           |     1 |
-| nl-informal   |     1 |
+| ko-kp         |     1 |
 +---------------+-------+
-121 rows in set (0.053 sec)
+131 rows in set (0.048 sec)
 ```
 
 #### Wikis by categories
@@ -633,38 +649,38 @@ MariaDB [mhglobal]> SELECT wiki_category, COUNT(*) as COUNT FROM cw_wikis GROUP 
 +-----------------+-------+
 | wiki_category   | COUNT |
 +-----------------+-------+
-| gaming          |  7937 |
-| fantasy         |  3171 |
-| fandom          |  2720 |
-| uncategorised   |  2425 |
-| entertainment   |  1487 |
-| literature      |  1439 |
-| community       |  1133 |
-| private         |  1123 |
-| history         |   800 |
-| education       |   793 |
-| music           |   586 |
-| software        |   560 |
-| politics        |   535 |
-| sport           |   374 |
-| humour          |   371 |
-| langling        |   292 |
-| science         |   285 |
-| military        |   241 |
-| geography       |   240 |
-| songcontest     |   232 |
-| artarc          |   217 |
-| religion        |   137 |
-| electronics     |   135 |
-| leisure         |   128 |
-| media           |   124 |
-| businessfinance |    95 |
-| medical         |    93 |
-| automotive      |    81 |
-| podcast         |    61 |
-|                 |     4 |
+| gaming          | 10404 |
+| fantasy         |  4009 |
+| fandom          |  3585 |
+| uncategorised   |  2897 |
+| entertainment   |  1937 |
+| literature      |  1848 |
+| community       |  1388 |
+| private         |  1315 |
+| history         |  1012 |
+| education       |   984 |
+| music           |   707 |
+| software        |   668 |
+| politics        |   631 |
+| sport           |   457 |
+| humour          |   443 |
+| science         |   359 |
+| langling        |   345 |
+| military        |   315 |
+| geography       |   314 |
+| artarc          |   282 |
+| songcontest     |   260 |
+| electronics     |   169 |
+| media           |   162 |
+| religion        |   162 |
+| leisure         |   159 |
+| businessfinance |   112 |
+| medical         |   110 |
+| automotive      |   105 |
+| podcast         |    71 |
+|                 |     7 |
 +-----------------+-------+
-30 rows in set (0.062 sec)
+30 rows in set (0.076 sec)
 ```
 
 ----
