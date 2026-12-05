@@ -4,6 +4,96 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-04 
+
+* 06:25 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject211: openssl-provider-legacy, libssl3t64, and openssl
+* 06:25 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:25 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject201: openssl-provider-legacy, libssl3t64, and openssl
+* 06:25 MirahezeLSBot: [void@puppet181] Upgraded packages on test151: libssl-dev, openssl-provider-legacy, libssl3t64, and openssl
+* 06:24 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftproxy171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:24 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftproxy161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:24 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject191: openssl-provider-legacy, libssl3t64, and openssl
+* 06:23 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject181: openssl-provider-legacy, libssl3t64, and openssl
+* 06:23 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:23 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject151: openssl-provider-legacy, libssl3t64, and openssl
+* 06:22 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftac171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:22 MirahezeLSBot: [void@puppet181] Upgraded packages on speedscope211: openssl-provider-legacy, libssl3t64, and openssl
+* 06:22 MirahezeLSBot: [void@puppet181] Upgraded packages on os191: openssl-provider-legacy, libssl3t64, and openssl
+* 06:22 MirahezeLSBot: [void@puppet181] Upgraded packages on reports171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:21 MirahezeLSBot: [void@puppet181] Upgraded packages on os162: openssl-provider-legacy, libssl3t64, and openssl
+* 06:21 MirahezeLSBot: [void@puppet181] Upgraded packages on os202: openssl-provider-legacy, libssl3t64, and openssl
+* 06:21 MirahezeLSBot: [void@puppet181] Upgraded packages on puppet181: openssl-provider-legacy, libssl3t64, and openssl
+* 06:20 MirahezeLSBot: [void@puppet181] Upgraded packages on os201: openssl-provider-legacy, libssl3t64, and openssl
+* 06:20 MirahezeLSBot: [void@puppet181] Upgraded packages on rdb191: openssl-provider-legacy, libssl3t64, and openssl
+* 06:20 MirahezeLSBot: [void@puppet181] Upgraded packages on mw211: openssl-provider-legacy, libssl3t64, and openssl
+* 06:20 MirahezeLSBot: [void@puppet181] Upgraded packages on os161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:19 MirahezeLSBot: [void@puppet181] Upgraded packages on phorge171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:19 MirahezeLSBot: [void@puppet181] Upgraded packages on prometheus151: openssl-provider-legacy, libssl3t64, and openssl
+* 06:19 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask181: openssl-provider-legacy, libssl3t64, and openssl
+* 06:18 MirahezeLSBot: [void@puppet181] Upgraded packages on os151: openssl-provider-legacy, libssl3t64, and openssl
+* 06:18 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:18 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:17 MirahezeLSBot: [void@puppet181] Upgraded packages on mw212: openssl-provider-legacy, libssl3t64, and openssl
+* 06:17 MirahezeLSBot: [void@puppet181] Upgraded packages on ns2: openssl-provider-legacy, libssl3t64, and openssl
+* 06:17 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask151: openssl-provider-legacy, libssl3t64, and openssl
+* 06:16 MirahezeLSBot: [void@puppet181] Upgraded packages on mw213: openssl-provider-legacy, libssl3t64, and openssl
+* 06:16 MirahezeLSBot: [void@puppet181] Upgraded packages on ns1: openssl-provider-legacy, libssl3t64, and openssl
+* 06:16 MirahezeLSBot: [void@puppet181] Upgraded packages on mw203: openssl-provider-legacy, libssl3t64, and openssl
+* 06:16 MirahezeLSBot: [void@puppet181] Upgraded packages on mw201: openssl-provider-legacy, libssl3t64, and openssl
+* 06:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mw202: openssl-provider-legacy, libssl3t64, and openssl
+* 06:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mw193: openssl-provider-legacy, libssl3t64, and openssl
+* 06:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mw192: openssl-provider-legacy, libssl3t64, and openssl
+* 06:14 MirahezeLSBot: [void@puppet181] Upgraded packages on mw172: openssl-provider-legacy, libssl3t64, and openssl
+* 06:14 MirahezeLSBot: [void@puppet181] Upgraded packages on ldap171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:14 MirahezeLSBot: [void@puppet181] Upgraded packages on mw183: openssl-provider-legacy, libssl3t64, and openssl
+* 06:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mw182: openssl-provider-legacy, libssl3t64, and openssl
+* 06:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mw191: openssl-provider-legacy, libssl3t64, and openssl
+* 06:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mw163: openssl-provider-legacy, libssl3t64, and openssl
+* 06:12 MirahezeLSBot: [void@puppet181] Upgraded packages on mw162: openssl-provider-legacy, libssl3t64, and openssl
+* 06:12 MirahezeLSBot: [void@puppet181] Upgraded packages on mw181: openssl-provider-legacy, libssl3t64, and openssl
+* 06:12 MirahezeLSBot: [void@puppet181] Upgraded packages on mw173: openssl-provider-legacy, libssl3t64, and openssl
+* 06:11 MirahezeLSBot: [void@puppet181] Upgraded packages on mw153: openssl-provider-legacy, libssl3t64, and openssl
+* 06:11 MirahezeLSBot: [void@puppet181] Upgraded packages on mw171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:11 MirahezeLSBot: [void@puppet181] Upgraded packages on mw161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:11 MirahezeLSBot: [void@puppet181] Upgraded packages on mw152: openssl-provider-legacy, libssl3t64, and openssl
+* 06:10 MirahezeLSBot: [void@puppet181] Upgraded packages on mem201: openssl-provider-legacy, libssl3t64, and openssl
+* 06:10 MirahezeLSBot: [void@puppet181] Upgraded packages on mw151: openssl-provider-legacy, libssl3t64, and openssl
+* 06:10 MirahezeLSBot: [void@puppet181] Upgraded packages on mem191: openssl-provider-legacy, libssl3t64, and openssl
+* 06:09 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo211: openssl-provider-legacy, libssl3t64, and openssl
+* 06:09 MirahezeLSBot: [void@puppet181] Upgraded packages on mon181: openssl-provider-legacy, libssl3t64, and openssl
+* 06:09 MirahezeLSBot: [void@puppet181] Upgraded packages on mem161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:09 MirahezeLSBot: [void@puppet181] Upgraded packages on llm191: openssl-provider-legacy, libssl3t64, and openssl
+* 06:08 MirahezeLSBot: [void@puppet181] Upgraded packages on graylog161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:08 MirahezeLSBot: [void@puppet181] Upgraded packages on mem151: openssl-provider-legacy, libssl3t64, and openssl
+* 06:08 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo151: openssl-provider-legacy, libssl3t64, and openssl
+* 06:08 MirahezeLSBot: [void@puppet181] Upgraded packages on kafka182: openssl-provider-legacy, libssl3t64, and openssl
+* 06:07 MirahezeLSBot: [void@puppet181] Upgraded packages on mattermost2: openssl-provider-legacy, libssl3t64, and openssl
+* 06:07 MirahezeLSBot: [void@puppet181] Upgraded packages on cp161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:07 MirahezeLSBot: [void@puppet181] Upgraded packages on cp171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:06 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud20: openssl-provider-legacy, libssl3t64, and openssl
+* 06:06 MirahezeLSBot: [void@puppet181] Upgraded packages on db181: openssl-provider-legacy, libssl3t64, and openssl
+* 06:06 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud16: openssl-provider-legacy, libssl3t64, and openssl
+* 06:06 MirahezeLSBot: [void@puppet181] Upgraded packages on db151: openssl-provider-legacy, libssl3t64, and openssl
+* 06:05 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud19: openssl-provider-legacy, libssl3t64, and openssl
+* 06:05 MirahezeLSBot: [void@puppet181] Upgraded packages on db201: openssl-provider-legacy, libssl3t64, and openssl
+* 06:05 MirahezeLSBot: [void@puppet181] Upgraded packages on bast181: openssl-provider-legacy, libssl3t64, and openssl
+* 06:04 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud18: openssl-provider-legacy, libssl3t64, and openssl
+* 06:04 MirahezeLSBot: [void@puppet181] Upgraded packages on db192: openssl-provider-legacy, libssl3t64, and openssl
+* 06:04 MirahezeLSBot: [void@puppet181] Upgraded packages on eventgate182: libssl-dev, openssl-provider-legacy, libssl3t64, and openssl
+* 06:04 MirahezeLSBot: [void@puppet181] Upgraded packages on db171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:03 MirahezeLSBot: [void@puppet181] Upgraded packages on db161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:03 MirahezeLSBot: [void@puppet181] Upgraded packages on db182: openssl-provider-legacy, libssl3t64, and openssl
+* 06:03 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud21: openssl-provider-legacy, libssl3t64, and openssl
+* 06:02 MirahezeLSBot: [void@puppet181] Upgraded packages on db193: openssl-provider-legacy, libssl3t64, and openssl
+* 06:02 MirahezeLSBot: [void@puppet181] Upgraded packages on db172: openssl-provider-legacy, libssl3t64, and openssl
+* 06:02 MirahezeLSBot: [void@puppet181] Upgraded packages on cp201: openssl-provider-legacy, libssl3t64, and openssl
+* 06:02 MirahezeLSBot: [void@puppet181] Upgraded packages on bast161: openssl-provider-legacy, libssl3t64, and openssl
+* 06:01 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud15: openssl-provider-legacy, libssl3t64, and openssl
+* 06:01 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud17: openssl-provider-legacy, libssl3t64, and openssl
+* 06:01 MirahezeLSBot: [void@puppet181] Upgraded packages on cp191: openssl-provider-legacy, libssl3t64, and openssl
+* 06:00 MirahezeLSBot: [void@puppet181] Upgraded packages on bots171: openssl-provider-legacy, libssl3t64, and openssl
+* 06:00 MirahezeLSBot: [void@puppet181] Upgraded packages on changeprop202: libssl-dev, openssl-provider-legacy, libssl3t64, and openssl
+
 ## 2026-12-03 
 
 * 04:16 MirahezeLSBot: [void@puppet181] Upgraded packages on bast181: nginx and nginx-common
