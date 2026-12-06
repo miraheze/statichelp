@@ -34,6 +34,7 @@ Please discuss enabling this option for all wikis that did not change this optio
  `{{ {{Support|strong}} }}` - little reason not to, self explanatory. --[90gq29](https://meta.miraheze.org/wiki/User:90gq29) ([talk](https://meta.miraheze.org/wiki/User_talk:90gq29)) 08:17, 10 November 2026 (UTC)
  `{{ {{oppose|weak}} }}` per [Unfunktion](https://meta.miraheze.org/wiki/User:Unfunktion)'s comments. The *need* isn't significant enough to make this default. [Doug](https://meta.miraheze.org/wiki/User:Doug) ([talk](https://meta.miraheze.org/wiki/User_talk:Doug)) 19:51, 22 November 2026 (UTC)
  `{{ {{Abstain}} }}`, because as per now, I've been regularly using a mixed of Visual editor and Wikitext since the dawn of Wikipedia editing, so I'm don't really mind by adding it as additional features since it's already existed in Wikipedia and doesn't really help me that much other than the guys that used to a programming software interface [Tado](https://meta.miraheze.org/wiki/User:Tado) ([talk](https://meta.miraheze.org/wiki/User_talk:Tado)) 01:25, 24 November 2026 (UTC)
+ `{{ {{Support|strong}} }}` This is not discoverable well on small screens due to being collapsed into a indistinguishable icon, and I believe making it the default will help discovery of it. [SeverityDuckling](https://meta.miraheze.org/wiki/User:SeverityDuckling) ([talk](https://meta.miraheze.org/wiki/User_talk:SeverityDuckling)) 16:16, 5 December 2026 (UTC)
 
 ### Discussion 1b 
 
@@ -144,6 +145,9 @@ This is a long overdue minor default setting configuration change, and it would 
 The proposal is simple and it is to set `$wgVisualEditorEnableWikitext` to **true** (enabled) on wikis that have it enabled or, when they wish to enable it, to set it to true. The enabling bureaucrat, or equivalent, would still be able to unset the setting.
 
 **Rationale:** Causes significant problems for users who have VisualEditor enabled by default and who use the VisualEditor source editor by default (also called the "2010 wikitext editor") in their [Special:Preferences](https://meta.miraheze.org/wiki/Special:Preferences) or [Special:GlobalPreferences](https://meta.miraheze.org/wiki/Special:GlobalPreferences), forcing them back to CodeEditor or having to disable that editor locally in their preferences. [Doug](https://meta.miraheze.org/wiki/User:Doug) ([talk](https://meta.miraheze.org/wiki/User_talk:Doug)) 19:59, 22 November 2026 (UTC)
+
+   For some reason I missed this proposal. I don't think it should be added to the existing proposal as it is written more than a month after the other proposals have started voting.
+   I do think this setting change is a good idea and it should go into the next batch of setting/extension changes. In fact, since upstream changed the default in [https://github.com/wikimedia/mediawiki-extensions-VisualEditor/commit/9f3d61ba6ba4e082020d682892adeaa65f231ff6](https://github.com/wikimedia/mediawiki-extensions-VisualEditor/commit/9f3d61ba6ba4e082020d682892adeaa65f231ff6) we should've done the same. [PetraMagna](https://meta.miraheze.org/wiki/User:PetraMagna) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna)) 16:33, 5 December 2026 (UTC)
 
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Noticeboard/Request_for_feedback:_changes_to_default_MediaWiki_settings_(2))**

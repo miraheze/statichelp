@@ -4,6 +4,53 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-05 
+
+* 17:50 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initEditCount --wiki=xyywiki (END - exit=0) (T14418)
+* 17:50 Waki285: Reassigned revisions 42186 and 42194 on xyywiki from Kirkburn to fandom:dev>Kirkburn (T14418)
+* 17:13 RhinosF1: DELETE FROM mw_permissions WHERE perm_dbname = "heswiki" and perm_group = "css/managment_perms";
+* 16:19 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on test151: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:18 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw212: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:17 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mwtask181: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:16 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw211: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:15 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mwtask171: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:15 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mwtask161: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:14 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw213: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:14 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw203: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:14 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw201: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:13 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mwtask151: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:13 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw202: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:13 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw193: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:12 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw183: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:12 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw192: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:11 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw191: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:11 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw173: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:11 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw153: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:10 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw172: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:10 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw182: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:10 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw181: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:09 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw162: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:09 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw163: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:08 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw161: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:08 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw171: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:08 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw151: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 16:07 MirahezeLSBot: [rhinos@puppet181] Upgraded packages on mw152: libswscale8, libavdevice61, libavformat61, libavfilter10, libavcodec61, libavutil59, libpostproc58, libswresample5, and ffmpeg
+* 08:56 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initEditCount --wiki=xyywiki (END - exit=0) (T14418)
+* 08:56 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=mw --from=Pppery --to=Pppery (END - exit=0) (T14418)
+* 08:56 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=w --from=Pppery --to=Pppery (END - exit=0) (T14418)
+* 08:56 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=wikipedia --from=Pppery --to=Pppery (END - exit=0) (T14418)
+* 08:56 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=fandom:dev --from=KockaAdmiralac --to=KockaAdmiralac (END - exit=0) (T14418)
+* 08:56 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=dev --from=Rodejong --to=Rodejong (END - exit=0) (T14418)
+* 08:55 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=mw --from=Pppery --to=Pppery --no-run (END - exit=0)
+* 08:54 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=w --from=Pppery --to=Pppery --no-run (END - exit=0)
+* 08:54 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=wikipedia --from=Pppery --to=Pppery --no-run (END - exit=0)
+* 08:54 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=fandom:dev --from=KockaAdmiralac --to=KockaAdmiralac --no-run (END - exit=0)
+* 08:54 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=xyywiki --import-prefix=dev --from=Rodejong --to=Rodejong --no-run (END - exit=0)
+* 07:53 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 38s (T16399)
+* 07:52 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16399)
+* 07:40 MirahezeLSBot: [waki285@test151] finished deploy of {'pr': 6678, 'pr_repo': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 07:40 MirahezeLSBot: [waki285@test151] Starting deploy of {'pr': 6678, 'pr_repo': 'config', 'config': True} to test151
+
 ## 2026-12-04 
 
 * 06:25 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject211: openssl-provider-legacy, libssl3t64, and openssl
