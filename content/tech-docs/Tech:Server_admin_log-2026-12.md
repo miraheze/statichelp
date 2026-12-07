@@ -4,6 +4,10 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-06 
+
+* 05:31 MirahezeLSBot: [reception@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php CreateWiki:DeleteWikis --wiki=loginwiki --delete Reception123 (END - exit=130)
+
 ## 2026-12-05 
 
 * 17:50 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initEditCount --wiki=xyywiki (END - exit=0) (T14418)
