@@ -177,5 +177,9 @@ iface ens19 inet static
         netmask 255.0.0.0
 ```
 
+## Categories
+
+* [Category:Services](https://meta.miraheze.org/wiki/Category:Services)
+
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Proxmox)**

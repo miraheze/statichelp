@@ -4,6 +4,33 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-07 
+
+* 20:49 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'upgrade_world': True, 'force': True, 'versions': '1.47', 'batch': True} to all - SUCCESS in 329s
+* 20:43 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'upgrade_world': True, 'force': True, 'versions': '1.47', 'batch': True} to all
+* 20:43 MirahezeLSBot: [universalomega@mwtask181] DEPLOY ABORTED: Canary check failed for publictestwiki.com@mw201
+* 20:38 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to all
+* 20:38 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to ['mwtask151', 'mwtask161', 'mwtask171'] - SUCCESS in 59s
+* 20:37 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to ['mwtask151', 'mwtask161', 'mwtask171']
+* 20:36 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to mwtask181 - SUCCESS in 137s
+* 20:34 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to mwtask181
+* 20:33 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to mwtask181
+* 20:32 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to mwtask181
+* 20:29 MirahezeLSBot: [universalomega@test151] finished deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to test151 - SUCCESS in 109s
+* 20:28 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to test151
+* 20:27 MirahezeLSBot: [universalomega@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 20:27 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to test151
+* 20:19 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'versions': '1.47', 'batch': True} to test151
+* 20:19 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'versions': '1.47'} to test151
+* 20:19 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'versions': '1.47'} to test151
+* 20:17 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'versions': '1.47'} to test151
+* 08:39 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'CreateWiki'} to all - SUCCESS in 94s (T16693)
+* 08:38 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'CreateWiki'} to all (T16693)
+* 08:35 MirahezeLSBot: [petramagna@test151] finished deploy of {'versions': 'all', 'upgrade_extensions': 'CreateWiki'} to test151 - SUCCESS in 18s (T16693)
+* 08:35 MirahezeLSBot: [petramagna@test151] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'CreateWiki'} to test151 (T16693)
+* 05:53 MirahezeLSBot: [petramagna@test151] finished deploy of {'folders': '1.47/includes'} to test151 - SUCCESS in 0s (T16003)
+* 05:53 MirahezeLSBot: [petramagna@test151] Starting deploy of {'folders': '1.47/includes'} to test151 (T16003)
+
 ## 2026-12-06 
 
 * 05:31 MirahezeLSBot: [reception@mwtask171] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php CreateWiki:DeleteWikis --wiki=loginwiki --delete Reception123 (END - exit=130)
