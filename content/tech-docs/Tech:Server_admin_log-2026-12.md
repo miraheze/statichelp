@@ -4,6 +4,14 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-09 
+
+* 10:48 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ResetWikiCaches --wiki=metawiki (END - exit=0) (T16306)
+* 10:47 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWIki:ResetWikiCaches --wiki=metawiki (END - exit=1) (T16306)
+* 10:47 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'config': True} to all - SUCCESS in 27s (T16306)
+* 10:46 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'config': True} to all (T16306)
+* 09:32 Reception123: DELETED and DROPPED (over 5 days) [https://issue-tracker.miraheze.org/P611](https://issue-tracker.miraheze.org/P611)
+
 ## 2026-12-08 
 
 * 22:50 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject201: libc-devtools, libc6-dev, libc-dev-bin, linux-libc-dev, libc6, libc-bin, dbus-session-bus-common, dbus-user-session, dbus-daemon, dbus-bin, dbus-system-bus-common, dbus, libdbus-1-3, libc-l10n, locales, and libde265-0
