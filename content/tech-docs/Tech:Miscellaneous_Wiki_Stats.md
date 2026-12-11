@@ -14,6 +14,21 @@ Please note that the number of requests is nowhere near the actual number of wik
 
 Other statistics can be found on [this page](https://meta.miraheze.org/wiki/User:Reception123/temp_stats) temporarily.
 
+## General Statistics 
+
+| +Stats |
+| **All wikis** | `{{ {{TOTALNUMBEROFWIKIS}} }}` |
+| **Private wikis** | `{{ {{NUMBEROFPRIVATEWIKIS}} }}` |
+| **Active wikis** | `{{ {{NUMBEROFACTIVEWIKIS}} }}` |
+| **Inactive wikis** | `{{ {{NUMBEROFINACTIVEWIKIS}} }}` |
+| **Closed wikis** | `{{ {{NUMBEROFCLOSEDWIKIS}} }}` |
+| **Deleted wikis** (*see note*) | [{{NUMBEROFDELETEDWIKIS}}](https://meta.miraheze.org/wiki/Special:DeletedWikis) |
+| **Permanently deleted wikis** ((since 2020)) | [30723](https://meta.miraheze.org/wiki/phorge:P613) |
+| **Custom domain wikis** | `{{ {{NUMBEROFCUSTOMDOMAINS}} }}` |
+| **DP exempt wikis** | `{{ {{NUMBEROFINACTIVITYEXEMPTWIKIS}} }}` |
+
+*NOTE*: Deleted wikis refers to wikis that are marked as deleted and are *waiting to be* permanently deleted. The number does **not** indicate the total number of wikis that have been deleted.
+
 ---
 
 ## Wiki request status per month 

@@ -78,5 +78,11 @@ A discussion is on-going about several proposed changes to Miraheze's default Me
 
 It looks like the [ManageWiki](https://meta.miraheze.org/wiki/mw:Extension:ManageWiki) extension underwent some significant upgrades. While laudable, it seems the changes caused some unnecessary breaking effects, deleting non-standard user groups. On [<code>librarymakerswiki</code>](https://meta.miraheze.org/wiki/mh:librarymakers), I [created](https://meta.miraheze.org/wiki/mh:librarymakers:Special:Redirect/logid/1787) a `gatekeeper` user group, which now no longer exists. In another case, on [<code>hypotheticalweatherwiki</code>](https://meta.miraheze.org/wiki/mh:hypotheticalweather), [Drew Indigo (nee Hypercane)](https://meta.miraheze.org/wiki/User:Drew_Indigo) had to re-add `rollbacker` to me despite never removing it. I believe these are related and wanted to send a note that this change had breaking effects, so you can highlight this for the Technology Team in terms of potential training gaps (i.e., missed script run, etc.). [Doug](https://meta.miraheze.org/wiki/User:Doug) ([talk](https://meta.miraheze.org/wiki/User_talk:Doug)) 19:46, 22 November 2026 (UTC)
 
+## MediaWiki 1.47 upgrade in progress 
+
+The Technology Team is currently in the process of upgrading to MediaWiki 1.47. If you encounter any issues, please report them on [Phorge](https://meta.miraheze.org/wiki/Phorge). You can see some of the changes in MediaWiki 1.47 on the [MediaWiki/1.47](https://meta.miraheze.org/wiki/MediaWiki/1.47) page.
+
+Currently, all new wikis, as well as all inactive and closed wikis, have been upgraded. We are now in the process of upgrading all remaining (active) wikis. [PetraMagna (Miraheze)](https://meta.miraheze.org/wiki/User:PetraMagna_(Miraheze)) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna_(Miraheze))) 21:17, 10 December 2026 (UTC)
+
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Noticeboard)**
