@@ -277,6 +277,11 @@ Following a successful [Request for Feedback](/tech-docs/technoticeboard-request
 * `wgTabberNeueEnableAnimation` is disabled.
 * `wgVectorResponsive` is set to `true` for all new wikis. Existing wikis are unaffected.
 Please note that if you have changed the setting manually on ManageWiki before, it will not be changed by us. [PetraMagna](https://meta.miraheze.org/wiki/User:PetraMagna) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna)) 11:58, 15 June 2026 (UTC)
+## Extension removal for the MediaWiki 1.46 update 
+
+As the [MediaWiki 1.46](https://meta.miraheze.org/wiki/MediaWiki/1.46) update draws near, the technology team is planning to remove several MediaWiki extensions due to both technical issues and perceived lack of usefulness/community interest.
+
+The list of extensions is on [Tech:Noticeboard/Removing extensions for the MediaWiki 1.46 upgrade](/tech-docs/technoticeboard-removing_extensions_for_the_mediawiki_1.46_upgrade). If your wiki is affected and you want to keep a particular extension, please join the discussion and explain why the extension is important to your wiki. Administrators and bureaucrats on affected wikis will also receive a Echo notification shortly. [PetraMagna](https://meta.miraheze.org/wiki/User:PetraMagna) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna)) 01:22, 19 July 2026 (UTC)
 
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Noticeboard/Archive_1)**

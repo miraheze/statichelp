@@ -56,12 +56,6 @@ It's been a month and a half since the last update on this. Could we get a statu
       the closest thing to an update is [phorge:T15794#330174](https://meta.miraheze.org/wiki/phorge:T15794#330174). [Jenny on Wiki](https://meta.miraheze.org/wiki/User:Jenny_on_Wiki) ([talk](https://meta.miraheze.org/wiki/User_talk:Jenny_on_Wiki)) 12:12, 15 November 2026 (UTC)
          After reading T15794 and then reading T15738 which was linked from that ticket, The comment "If we ever re-enable the extension" made by PetraMagna in T15738 in early August makes me worry. Are we *ever* going to get Maps back? If we're not going to get Maps back, please provide the migration strategy to a replacement extension. -- [Robkelk](https://meta.miraheze.org/wiki/User:Robkelk) ([talk](https://meta.miraheze.org/wiki/User_talk:Robkelk)) 14:10, 15 November 2026 (UTC)
 
-## Extension removal for the MediaWiki 1.46 update 
-
-As the [MediaWiki 1.46](https://meta.miraheze.org/wiki/MediaWiki/1.46) update draws near, the technology team is planning to remove several MediaWiki extensions due to both technical issues and perceived lack of usefulness/community interest.
-
-The list of extensions is on [Tech:Noticeboard/Removing extensions for the MediaWiki 1.46 upgrade](/tech-docs/technoticeboard-removing_extensions_for_the_mediawiki_1.46_upgrade). If your wiki is affected and you want to keep a particular extension, please join the discussion and explain why the extension is important to your wiki. Administrators and bureaucrats on affected wikis will also receive a Echo notification shortly. [PetraMagna](https://meta.miraheze.org/wiki/User:PetraMagna) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna)) 01:22, 19 July 2026 (UTC)
-
 ## New Request for Feedback: RequestWiki redesign 
 
 Please provide your comments on [Request for Feedback: RequestWiki redesign](https://meta.miraheze.org/wiki//Request_for_Feedback:_RequestWiki_redesign) if you have any opinions there.

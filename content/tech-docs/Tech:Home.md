@@ -6,6 +6,7 @@ title: Tech:Home
  `{{ {{Tech navigation|main|header=Technology team|description=Welcome to the hub for all of Miraheze's Technology team, the people behind Miraheze's servers! Learn more about us and what we do on Miraheze Meta.|keywords=miraheze tech, miraheze sysadmins, miraheze system administrators}} }}`
 
 ### Inside Technology:
+* December 2026: Miraheze upgraded to MediaWiki 1.47!
 * September 2026: Miraheze upgraded to MediaWiki 1.46!
 * February 2026: Miraheze upgraded to MediaWiki 1.45!
 * September 2025: Miraheze upgraded to MediaWiki 1.44!

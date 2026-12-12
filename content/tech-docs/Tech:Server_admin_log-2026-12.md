@@ -4,6 +4,86 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-11 
+
+* 23:19 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 31s (T15714)
+* 23:18 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T15714)
+* 23:18 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ToggleExtension --wiki=metawiki --name=userpageeditprotection --all-wikis --disable --execute (END - exit=0; time=27s) (T15714)
+* 23:17 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ToggleExtension --wiki=metawiki --name=userpageeditprotection --all-wikis --disable --execute (START) (T15714)
+* 23:16 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data /usr/local/bin/foreachwikiindblist /tmp/userpageeditprotection.php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --setting=wgRestrictUserPageEditing --value=true --execute (END - exit=0; time=926s) (T15714)
+* 23:00 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data /usr/local/bin/foreachwikiindblist /tmp/userpageeditprotection.php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --setting=wgRestrictUserPageEditing --value=true --execute (START) (T15714)
+* 23:00 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 32s (T15714)
+* 23:00 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T15714)
+* 23:00 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data /usr/local/bin/foreachwikiindblist /tmp/userpageeditprotection.php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --setting=wgRestrictUserPageEditing --value=true --execute (END - exit=130; time=603s) (T15714)
+* 22:50 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data /usr/local/bin/foreachwikiindblist /tmp/userpageeditprotection.php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --setting=wgRestrictUserPageEditing --value=true --execute (START) (T15714)
+* 22:48 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data /usr/local/bin/foreachwikiindblist /tmp/userpageeditprotection.php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings wgRestrictUserPageEditing --setting --value true --execute (END - exit=130; time=51s) (T15714)
+* 22:48 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data /usr/local/bin/foreachwikiindblist /tmp/userpageeditprotection.php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings wgRestrictUserPageEditing --setting --value true --execute (START) (T15714)
+* 22:46 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': ['ManageWiki', 'MirahezeMagic']} to all - SUCCESS in 44s
+* 22:46 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': ['ManageWiki', 'MirahezeMagic']} to all
+* 22:45 MirahezeLSBot: [universalomega@mwtask181] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 22:45 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'MirahezeMagic'} to all
+* 22:38 MirahezeLSBot: [jenny@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php updateSpecialPages --wiki=battlecatswiki --only=Wantedpages (END - exit=0)
+* 22:37 MirahezeLSBot: [jenny@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php updateSpecialPages --wiki=battlecatswiki --only=WantedPages (END - exit=0)
+* 22:24 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php OATHAuth:UpdateKeysToLatestVersion --wiki=metawiki (END - exit=0)
+* 22:23 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php sql --wiki=metawiki --wikidb=mhglobal --query 'DROP TABLE users_to_rename;' (END - exit=0)
+* 17:01 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'pull': 'config', 'config': True, 'debug': True} to all - SUCCESS in 29s (T16512)
+* 17:00 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'pull': 'config', 'config': True, 'debug': True} to all (T16512)
+* 16:59 MirahezeLSBot: [petramagna@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 16:59 MirahezeLSBot: [petramagna@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 16:58 MirahezeLSBot: [petramagna@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output.
+* 16:58 MirahezeLSBot: [petramagna@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 16:56 MirahezeLSBot: [petramagna@test151] finished deploy of {'pr': 6684, 'pr_repo': 'config', 'config': True} to test151 - SUCCESS in 0s (T16512)
+* 16:56 MirahezeLSBot: [petramagna@test151] Starting deploy of {'pr': 6684, 'pr_repo': 'config', 'config': True} to test151 (T16512)
+* 16:22 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 33s
+* 16:21 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 16:21 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 1s
+* 16:21 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 14:30 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=remmmxwiki --new=remmxwiki --user=Waki285 --rename (END - exit=0) (T16710)
+* 14:28 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=remmmxwiki --new=remmxwiki --user=Waki285 (END - exit=0) (T16710)
+* 14:20 Waki285: Purge Cloudflare cache for 1d6chanwiki
+* 12:22 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 35s
+* 12:22 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 12:02 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'EmbedVideo'} to all - SUCCESS in 104s
+* 12:00 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'EmbedVideo'} to all
+* 11:49 MirahezeLSBot: [petramagna@test151] finished deploy of {'versions': 'all', 'upgrade_extensions': 'EmbedVideo'} to test151 - SUCCESS in 10s
+* 11:49 MirahezeLSBot: [petramagna@test151] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'EmbedVideo'} to test151
+* 07:17 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'config': True} to all - SUCCESS in 38s
+* 07:16 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'config': True} to all
+* 07:15 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config'} to all - SUCCESS in 1s
+* 07:15 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config'} to all
+* 04:45 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all - SUCCESS in 93s
+* 04:44 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all
+* 03:20 MirahezeLSBot: [petramagna@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[0-9]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 01:21 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:RecalculateGlobalEditCountForUsers --wiki=testwiki (END - exit=0) (T16652)
+* 01:21 Waki285: Corrected local edit counts to include archived revisions for TigerZhang, TigerZhang1004 and TigerZhang2 on harrypotterzhwiki (T16652)
+* 01:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=harrypotterzhwiki --import-prefix=wikia:harrypotter:zh --from=TigerZhang3 --to=TigerZhang (END - exit=0) (T16652)
+* 01:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php reassignEdits --wiki=harrypotterzhwiki TigerZhang2 TigerZhang (END - exit=0) (T16652)
+* 01:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php reassignEdits --wiki=harrypotterzhwiki TigerZhang1004 TigerZhang (END - exit=0) (T16652)
+* 01:17 MirahezeLSBot: [petramagna@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[st]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 01:07 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:createLocalAccount --wiki=harrypotterwiki TigerZhang (END - exit=0) (T16652)
+* 01:07 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:CreateLocalAccount --wiki=harrypotterwiki TigerZhang (END - exit=1) (T16652)
+* 00:58 MirahezeLSBot: [petramagna@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[wx]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 00:58 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[uv]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 00:57 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[z]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 00:55 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[y]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 00:53 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[mno]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 00:48 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[pqr]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 00:47 Waki285: Corrected local edit counts to include archived revisions for TigerZhang, LovelyCat and Desktop-0114514 on adofaiwiki (T16675)
+* 00:47 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:RecalculateGlobalEditCountForUsers --wiki=testwiki /tmp/t16675-users.txt (END - exit=0) (T16675)
+* 00:44 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:RecalculateGlobalEditCountForUsers --wiki=testwiki /tmp/t16675-users.txt (END - exit=0) (T16675)
+* 00:41 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initEditCount --wiki=adofaiwiki (END - exit=0) (T16675)
+* 00:41 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=adofaiwiki --import-prefix=Moreinfo --from=3546966302656808 --to=Desktop-0114514 (END - exit=0) (T16675)
+* 00:41 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=adofaiwiki '--import-prefix=Project:Wiki条例' --from=3546966302656808 --to=Desktop-0114514 (END - exit=0) (T16675)
+* 00:41 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=adofaiwiki --import-prefix=color --from=3546966302656808 --to=Desktop-0114514 (END - exit=0) (T16675)
+* 00:38 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[ghi]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 00:33 MirahezeLSBot: [petramagna@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:BatchUpgradeWikis --wiki=metawiki --active '--regex=/^[jkl]/' --force --json=./1.47.json --wikis-per-batch=500 (END - exit=0)
+* 00:32 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=adofaiwiki --import-prefix=exported --from=3546966302656808 --to=Desktop-0114514 (END - exit=0) (T16675)
+* 00:32 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=adofaiwiki --import-prefix=wikibillgamewiki --from=3546966302656808 --to=Desktop-0114514 (END - exit=0) (T16675)
+* 00:32 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=adofaiwiki '--import-prefix=官方精选关卡' --from=1679147698 --to=LovelyCat (END - exit=0) (T16675)
+* 00:32 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=adofaiwiki --import-prefix=wikibillgamewiki --from=1679147698 --to=LovelyCat (END - exit=0) (T16675)
+* 00:31 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=adofaiwiki --import-prefix=wikibillgamewiki --from=489952946 --to=TigerZhang (END - exit=0) (T16675)
+* 00:18 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.46/maintenance/run.php ManageWiki:PopulateGroupPermissionsWithDefaults --wiki=transportswiki --overwrite (END - exit=0) (T16646)
+
 ## 2026-12-10 
 
 * 23:26 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 29s
