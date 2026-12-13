@@ -4,6 +4,114 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-12 
+
+* 16:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=loginwiki --setting=wgMFEnableMobilePreferences --setting=wgMFLazyLoadImages --setting=wgMFLazyLoadSkipSmallImages --setting=wgMFUseDesktopSpecialEditWatchlistPage --setting=wgMinervaEnableSiteNotice --setting=wgMinervaNightMode --remove --all-wikis --execute (END - exit=0; time=416s) (T16736)
+* 16:14 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=loginwiki --setting=wgMFEnableMobilePreferences --setting=wgMFLazyLoadImages --setting=wgMFLazyLoadSkipSmallImages --setting=wgMFUseDesktopSpecialEditWatchlistPage --setting=wgMinervaEnableSiteNotice
+* 16:12 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 36s (T16736)
+* 16:11 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16736)
+* 15:11 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 32s (T16633)
+* 15:11 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16633)
+* 15:02 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 41s
+* 15:02 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 05:23 MirahezeLSBot: [petramagna@test151] finished deploy of {'pr': 6274, 'pr_repo': 'config', 'config': True} to test151 - SUCCESS in 1s
+* 05:23 MirahezeLSBot: [petramagna@test151] Starting deploy of {'pr': 6274, 'pr_repo': 'config', 'config': True} to test151
+* 04:24 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php /srv/mediawiki/1.47/extensions/CentralAuth/maintenance/createLocalAccount.php --wiki=fnafbwiki 'Universal Omega (Miraheze)' (END - exit=0)
+* 04:20 Universal Omega: fnafbwiki: $cache = MediaWiki\MediaWikiServices::getInstance()->getObjectCacheFactory()->getLocalClusterInstance();$cache->delete( $cache->makeKey( 'AuthManager', 'autocreate-failed', md5( 'Universal Omega (Miraheze)' ) ) );
+* 04:19 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php /srv/mediawiki/1.47/extensions/CentralAuth/maintenance/createLocalAccount.php --wiki=fnafbwiki 'Universal Omega (Miraheze)' (END - exit=1)
+* 04:17 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php /srv/mediawiki/1.47/extensions/CentralAuth/maintenance/createLocalAccount.php --wiki=fnafbwiki 'Universal Omega (Miraheze)' (END - exit=0)
+* 03:24 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=escapefromtarkovwiki (START)
+* 03:24 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=escapefromtarkovwiki --no-updates --username-prefix=fandom:escapefromtarkov /home/universalomega/escapefromtarkovwiki-20261211091014.xml (END - exit=0; time=11756s)
+* 03:03 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_skins': 'apex'} to all - SUCCESS in 45s (T16665)
+* 03:02 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_skins': 'apex'} to all (T16665)
+* 02:58 Universal Omega: cleanup-old-mediawiki 1.46 on all mw and mwtask servers
+* 00:42 MirahezeLSBot: [somerandomdeveloper@mwtask181] finished deploy of {'versions': 'all', 'apply_patches': '1.47'} to all - SUCCESS in 150s (T16249)
+* 00:39 MirahezeLSBot: [somerandomdeveloper@mwtask181] Starting deploy of {'versions': 'all', 'apply_patches': '1.47'} to all (T16249)
+* 00:37 MirahezeLSBot: [somerandomdeveloper@test151] finished deploy of {'versions': 'all', 'apply_patches': '1.47'} to test151 - SUCCESS in 5s
+* 00:36 MirahezeLSBot: [somerandomdeveloper@test151] Starting deploy of {'versions': 'all', 'apply_patches': '1.47'} to test151
+* 00:27 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject191: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:27 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftproxy161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:27 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftproxy171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:26 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject201: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:26 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:26 MirahezeLSBot: [void@puppet181] Upgraded packages on test151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:25 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:25 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject181: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:25 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftac171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:25 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:24 MirahezeLSBot: [void@puppet181] Upgraded packages on os162: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:24 MirahezeLSBot: [void@puppet181] Upgraded packages on os161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:24 MirahezeLSBot: [void@puppet181] Upgraded packages on reports171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:23 MirahezeLSBot: [void@puppet181] Upgraded packages on phorge171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:23 MirahezeLSBot: [void@puppet181] Upgraded packages on os202: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:23 MirahezeLSBot: [void@puppet181] Upgraded packages on os201: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:22 MirahezeLSBot: [void@puppet181] Upgraded packages on puppet181: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:22 MirahezeLSBot: [void@puppet181] Upgraded packages on os151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:22 MirahezeLSBot: [void@puppet181] Upgraded packages on prometheus151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:22 MirahezeLSBot: [void@puppet181] Upgraded packages on os191: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:21 MirahezeLSBot: [void@puppet181] Upgraded packages on mw212: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:21 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask181: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:21 MirahezeLSBot: [void@puppet181] Upgraded packages on mw211: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:21 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:20 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:20 MirahezeLSBot: [void@puppet181] Upgraded packages on mw213: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:20 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:19 MirahezeLSBot: [void@puppet181] Upgraded packages on mw193: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:19 MirahezeLSBot: [void@puppet181] Upgraded packages on mw202: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:19 MirahezeLSBot: [void@puppet181] Upgraded packages on mw203: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:18 MirahezeLSBot: [void@puppet181] Upgraded packages on mw201: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:18 MirahezeLSBot: [void@puppet181] Upgraded packages on mw192: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:18 MirahezeLSBot: [void@puppet181] Upgraded packages on mw181: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:18 MirahezeLSBot: [void@puppet181] Upgraded packages on mw183: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:17 MirahezeLSBot: [void@puppet181] Upgraded packages on mem191: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:17 MirahezeLSBot: [void@puppet181] Upgraded packages on mw173: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:17 MirahezeLSBot: [void@puppet181] Upgraded packages on mw182: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:16 MirahezeLSBot: [void@puppet181] Upgraded packages on mw191: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:16 MirahezeLSBot: [void@puppet181] Upgraded packages on mw163: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:16 MirahezeLSBot: [void@puppet181] Upgraded packages on mw162: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:16 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo211: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mw172: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mw161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mw171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mw151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:14 MirahezeLSBot: [void@puppet181] Upgraded packages on mem201: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:14 MirahezeLSBot: [void@puppet181] Upgraded packages on llm191: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:14 MirahezeLSBot: [void@puppet181] Upgraded packages on mw153: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mw152: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mon181: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mem161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:13 MirahezeLSBot: [void@puppet181] Upgraded packages on graylog161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:12 MirahezeLSBot: [void@puppet181] Upgraded packages on mem151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:12 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:12 MirahezeLSBot: [void@puppet181] Upgraded packages on ldap171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:11 MirahezeLSBot: [void@puppet181] Upgraded packages on bast181: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:11 MirahezeLSBot: [void@puppet181] Upgraded packages on db161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:11 MirahezeLSBot: [void@puppet181] Upgraded packages on cp161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:10 MirahezeLSBot: [void@puppet181] Upgraded packages on db181: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:10 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud16: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:10 MirahezeLSBot: [void@puppet181] Upgraded packages on db182: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:09 MirahezeLSBot: [void@puppet181] Upgraded packages on db151: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:09 MirahezeLSBot: [void@puppet181] Upgraded packages on cp171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:09 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud17: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:09 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=escapefromtarkovwiki --no-updates --username-prefix=fandom:escapefromtarkov /home/universalomega/escapefromtarkovwiki-20261211091014.xml (START)
+* 00:08 MirahezeLSBot: [void@puppet181] Upgraded packages on cp201: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:08 MirahezeLSBot: [void@puppet181] Upgraded packages on db171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:08 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 29s
+* 00:08 MirahezeLSBot: [void@puppet181] Upgraded packages on db172: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:08 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud19: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:07 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 00:07 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud20: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:07 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud18: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:06 MirahezeLSBot: [void@puppet181] Upgraded packages on bots171: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:06 MirahezeLSBot: [void@puppet181] Upgraded packages on cp191: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:06 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud15: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:06 MirahezeLSBot: [void@puppet181] Upgraded packages on bast161: libheif-plugin-x265, libheif-plugin-dav1d, libheif-plugin-aomenc, libheif1, and libheif-plugin-libde265
+* 00:05 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initSiteStats --wiki=escapefromtarkovwiki --active --update (END - exit=0)
+* 00:05 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=escapefromtarkovwiki (END - exit=0; time=2s)
+* 00:05 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=escapefromtarkovwiki (START)
+* 00:05 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=escapefromtarkovwiki --no-updates --username-prefix=fandom:escapefromtarkov /home/universalomega/escapefromtarkovwiki-20261211091014.xml (END - exit=1; time=1s)
+* 00:05 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=escapefromtarkovwiki --no-updates --username-prefix=fandom:escapefromtarkov /home/universalomega/escapefromtarkovwiki-20261211091014.xml (START)
+
 ## 2026-12-11 
 
 * 23:19 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 31s (T15714)
