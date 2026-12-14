@@ -4,6 +4,79 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-13 
+
+* 18:01 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 26s (T16418)
+* 18:01 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16418)
+* 17:33 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=allohistoricaversaliswiki --new=alloafricaustraliswiki --user=Waki285 --rename (END - exit=0) (T16729)
+* 17:31 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=allohistoricaversaliswiki --new=alloafricaustraliswiki --user=Waki285 (END - exit=0) (T16729)
+* 15:08 Waki285: Deleted wiki.prison-mc[.]com CF custom hostname
+* 14:59 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject191: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:58 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject201: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:58 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject161: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:58 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject181: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy161: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject171: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy171: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on test151: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:56 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftac171: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:56 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject151: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:54 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask181: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:54 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask171: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:54 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask161: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw202: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw203: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask151: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw193: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw201: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw192: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw191: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw183: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw182: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw181: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw171: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw163: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw173: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw153: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw162: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw172: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw152: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw151: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw161: libgstreamer-plugins-base1.0-0, libgstreamer-gl1.0-0, gstreamer1.0-gl, and gstreamer1.0-plugins-base
+* 14:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud19: libgstreamer-plugins-base1.0-0
+* 14:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud17: libgstreamer-plugins-base1.0-0
+* 14:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud20: libgstreamer-plugins-base1.0-0
+* 14:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud21: libgstreamer-plugins-base1.0-0
+* 14:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud16: libgstreamer-plugins-base1.0-0
+* 14:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud18: libgstreamer-plugins-base1.0-0
+* 14:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud15: libgstreamer-plugins-base1.0-0
+* 11:08 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'pull': 'config', 'config': True, 'debug': True} to all - SUCCESS in 25s (T12839)
+* 11:07 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'pull': 'config', 'config': True, 'debug': True} to all (T12839)
+* 10:30 MirahezeLSBot: [petramagna@test151] finished deploy of {'pr': 6274, 'pr_repo': 'config', 'config': True} to test151 - SUCCESS in 0s (T12839)
+* 10:30 MirahezeLSBot: [petramagna@test151] Starting deploy of {'pr': 6274, 'pr_repo': 'config', 'config': True} to test151 (T12839)
+* 10:05 MirahezeLSBot: [petramagna@puppet181] enabled puppet
+* 10:04 MirahezeLSBot: [petramagna@puppet181] sudo salt-ssh -E (mwtask|test).* cmd.run puppet agent --enable
+* 09:41 MirahezeLSBot: [petramagna@puppet181] sudo salt-ssh -E (mwtask|test).* cmd.run puppet agent --disable "PetraMagna -- test chart changes"
+* 09:30 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=metawiki --setting=wgScribuntoUseGeSHi --remove --all-wikis --execute (END - exit=0; time=261s) (T16473)
+* 09:25 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'pull': 'config', 'config': True, 'debug': True} to all - SUCCESS in 26s (T16473)
+* 09:25 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=metawiki --setting=wgScribuntoUseGeSHi --remove --all-wikis --execute (START) (T16473)
+* 09:25 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'pull': 'config', 'config': True, 'debug': True} to all (T16473)
+* 09:24 MirahezeLSBot: [petramagna@test151] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=metawikibeta --setting=wgScribuntoUseGeSHi --remove --all-wikis --execute (END - exit=0; time=1s)
+* 09:24 MirahezeLSBot: [petramagna@test151] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=metawikibeta --setting=wgScribuntoUseGeSHi --remove --all-wikis --execute (START)
+* 09:24 MirahezeLSBot: [petramagna@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 1s (T16473)
+* 09:24 MirahezeLSBot: [petramagna@test151] Starting deploy of {'pull': 'config', 'config': True} to test151 (T16473)
+* 07:33 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 27s (T16633)
+* 07:33 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16633)
+* 05:12 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initSiteStats --wiki=escapefromtarkovwiki --active --update (END - exit=0)
+* 05:12 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=escapefromtarkovwiki (END - exit=137; time=92844s)
+* 04:56 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud20: libunbound8
+* 04:56 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud17: libunbound8
+* 04:56 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud19: libunbound8
+* 04:55 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud18: libunbound8
+* 04:55 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud15: libunbound8
+* 04:55 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud21: libunbound8
+* 04:55 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud16: libunbound8
+
 ## 2026-12-12 
 
 * 16:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=loginwiki --setting=wgMFEnableMobilePreferences --setting=wgMFLazyLoadImages --setting=wgMFLazyLoadSkipSmallImages --setting=wgMFUseDesktopSpecialEditWatchlistPage --setting=wgMinervaEnableSiteNotice --setting=wgMinervaNightMode --remove --all-wikis --execute (END - exit=0; time=416s) (T16736)
