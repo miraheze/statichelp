@@ -56,14 +56,6 @@ It's been a month and a half since the last update on this. Could we get a statu
       the closest thing to an update is [phorge:T15794#330174](https://meta.miraheze.org/wiki/phorge:T15794#330174). [Jenny on Wiki](https://meta.miraheze.org/wiki/User:Jenny_on_Wiki) ([talk](https://meta.miraheze.org/wiki/User_talk:Jenny_on_Wiki)) 12:12, 15 November 2026 (UTC)
          After reading T15794 and then reading T15738 which was linked from that ticket, The comment "If we ever re-enable the extension" made by PetraMagna in T15738 in early August makes me worry. Are we *ever* going to get Maps back? If we're not going to get Maps back, please provide the migration strategy to a replacement extension. -- [Robkelk](https://meta.miraheze.org/wiki/User:Robkelk) ([talk](https://meta.miraheze.org/wiki/User_talk:Robkelk)) 14:10, 15 November 2026 (UTC)
 
-## New Request for Feedback: RequestWiki redesign 
-
-Please provide your comments on [Request for Feedback: RequestWiki redesign](https://meta.miraheze.org/wiki//Request_for_Feedback:_RequestWiki_redesign) if you have any opinions there.
-
-Thank you,
-
-[Universal Omega (Miraheze)](https://meta.miraheze.org/wiki/User:Universal_Omega_(Miraheze)) ([talk](https://meta.miraheze.org/wiki/User_talk:Universal_Omega_(Miraheze))) 20:09, 12 September 2026 (UTC)
-
 ## New Request for feedback on changes to default MediaWiki settings 
 
 A discussion is on-going about several proposed changes to Miraheze's default MediaWiki settings at [Tech:Noticeboard/Request for feedback: changes to default MediaWiki settings (2)](/tech-docs/technoticeboard-request_for_feedback_changes_to_default_mediawiki_settings_(2)). Please cast your vote or express your thoughts about these changes. [PetraMagna](https://meta.miraheze.org/wiki/User:PetraMagna) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna)) 02:04, 18 October 2026 (UTC)
@@ -77,6 +69,14 @@ It looks like the [ManageWiki](https://meta.miraheze.org/wiki/mw:Extension:Manag
 The Technology Team is currently in the process of upgrading to MediaWiki 1.47. If you encounter any issues, please report them on [Phorge](https://meta.miraheze.org/wiki/Phorge). You can see some of the changes in MediaWiki 1.47 on the [MediaWiki/1.47](https://meta.miraheze.org/wiki/MediaWiki/1.47) page.
 
 Currently, all new wikis, as well as all inactive and closed wikis, have been upgraded. We are now in the process of upgrading all remaining (active) wikis. [PetraMagna (Miraheze)](https://meta.miraheze.org/wiki/User:PetraMagna_(Miraheze)) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna_(Miraheze))) 21:17, 10 December 2026 (UTC)
+
+## Request for feedback: Limited self-deletion of wikis 
+
+In a [recently closed advisory RfC](https://meta.miraheze.org/wiki/Requests_for_Comment/Reducing_Superfluous_Steward_Supervision#Proposal_2.1:_Wiki_deletion_by_a_bureaucrat), a proposal to allow for limited self deletion was defeated by an 8-6 vote. The main issue identified was that it allowed wiki deletions even where there are multiple bureaucrats or editors are therefore it was considered that there were risks of abuse. I'd like to propose a much narrower alternative that would cover the vast majority of cases that currently must be dealt with by Stewards and that wouldn't present any risks of abuse, since it would only apply where no other users have ever edited the wiki. If there are any objections or comments regarding this new proposal, feel free to add them below.
+
+**A bureaucrat has the ability to delete a wiki if they are the sole bureaucrat and the sole editor of that wiki. Bureaucrat deletions must be logged on Meta Miraheze.**
+
+[Reception123](https://meta.miraheze.org/wiki/User:Reception123) [(talk)](https://meta.miraheze.org/wiki/User_talk:Reception123) ([<span style="color:#33FFE3; font-weight: bold;">C</span>](https://meta.miraheze.org/wiki/Special:Contributions/Reception123)) 08:06, 14 December 2026 (UTC)
 
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Noticeboard)**

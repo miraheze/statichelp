@@ -4,6 +4,49 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-14 
+
+* 23:26 @paladox: increase db182 disk by 187gib (200gb)
+* 22:20 MirahezeLSBot: [jenny@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildtextindex --wiki=eastbunnyhopwiki (END - exit=0; time=1s) (T16752)
+* 22:20 MirahezeLSBot: [jenny@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildtextindex --wiki=eastbunnyhopwiki (START) (T16752)
+* 22:07 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=metawiki --old=angeddestructionwiki --new=anged_destructionwiki '--user=Universal Omega' --rename (END - exit=0) (T16739)
+* 22:04 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=metawiki --old=angeddestructionwiki --new=anged_destructionwiki '--user=Universal Omega' (END - exit=0) (T16739)
+* 22:03 MirahezeLSBot: [jenny@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CirrusSearch:UpdateSearchIndexConfig --wiki=eastbunnyhopwiki --startOver (END - exit=1) (T16752)
+* 22:03 MirahezeLSBot: [jenny@mwtask171] curl -X DELETE [https://opensearch-mw.wikitide.net/eastbunnyhopwiki_content](https://opensearch-mw.wikitide.net/eastbunnyhopwiki_content) [https://opensearch-mw.wikitide.net/eastbunnyhopwiki_general](https://opensearch-mw.wikitide.net/eastbunnyhopwiki_general) (T16752)
+* 21:59 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'MirahezeMagic'} to all - SUCCESS in 38s
+* 21:58 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'MirahezeMagic'} to all
+* 21:57 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'l10n': True, 'versions': 'all'} to all - SUCCESS in 44s
+* 21:56 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'l10n': True, 'versions': 'all'} to all
+* 21:56 MirahezeLSBot: [universalomega@test151] finished deploy of {'versions': 'all', 'upgrade_extensions': 'MirahezeMagic'} to test151 - SUCCESS in 8s
+* 21:56 MirahezeLSBot: [universalomega@test151] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'MirahezeMagic'} to test151
+* 21:55 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'CreateWiki'} to all - SUCCESS in 39s
+* 21:55 MirahezeLSBot: [universalomega@test151] finished deploy of {'l10n': True, 'versions': 'all'} to test151 - SUCCESS in 10s
+* 21:55 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'CreateWiki'} to all
+* 21:54 MirahezeLSBot: [universalomega@test151] Starting deploy of {'l10n': True, 'versions': 'all'} to test151
+* 21:54 MirahezeLSBot: [universalomega@test151] finished deploy of {'versions': 'all', 'upgrade_extensions': 'CreateWiki'} to test151 - SUCCESS in 8s
+* 21:54 MirahezeLSBot: [universalomega@test151] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'CreateWiki'} to test151
+* 21:51 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 27s
+* 21:51 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 21:50 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 21:50 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 19:10 MirahezeLSBot: [rhinos@puppet181] sudo salt-ssh -E cp.* cmd.run varnishadm ban req.http.Host == wiki.soulframeru.com T16664
+* 19:10 MirahezeLSBot: [rhinos@puppet181] --help
+* 18:16 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'versions': 'all', 'apply_patches': 'extensions/DataMaps'} to all - SUCCESS in 27s (T16738)
+* 18:15 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'versions': 'all', 'apply_patches': 'extensions/DataMaps'} to all (T16738)
+* 18:01 MirahezeLSBot: [petramagna@test151] finished deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': 'DataMaps'} to test151 - SUCCESS in 9s (T16738)
+* 18:01 MirahezeLSBot: [petramagna@test151] Starting deploy of {'force_upgrade': True, 'versions': 'all', 'upgrade_extensions': 'DataMaps'} to test151 (T16738)
+* 16:25 MirahezeLSBot: [petramagna@test151] finished deploy of {'folders': '1.47/extensions/DataMaps'} to test151 - SUCCESS in 0s (T16738)
+* 16:25 MirahezeLSBot: [petramagna@test151] Starting deploy of {'folders': '1.47/extensions/DataMaps'} to test151 (T16738)
+* 16:23 PetraMagna: For all wikis with CommentStreams, fix T16722. Check whether the mws_title_index table exists. If it does and is out-of-date, drop and recreate the table.
+* 16:11 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 27s
+* 16:10 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 14:52 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ResetWikiCaches --wiki=soulframeruwiki (END - exit=0) (T16664)
+* 14:48 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php /srv/mediawiki/1.47/maintenance/purgeList.php --wiki=soulframeruwiki --verbose (END - exit=0; time=1s) (T16664)
+* 14:48 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php /srv/mediawiki/1.47/maintenance/purgeList.php --wiki=soulframeruwiki --verbose (START) (T16664)
+* 14:46 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:GenerateMirahezeSitemap --wiki=soulframeruwiki (END - exit=0) (T16664)
+* 13:58 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=skdoorshardcorewiki --new=hyperbloomwiki --user=Waki285 --rename (END - exit=0) (T16747)
+* 13:56 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=skdoorshardcorewiki --new=hyperbloomwiki --user=Waki285 (END - exit=0) (T16747)
+
 ## 2026-12-13 
 
 * 18:01 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 26s (T16418)

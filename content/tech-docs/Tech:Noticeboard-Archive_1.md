@@ -282,6 +282,13 @@ Please note that if you have changed the setting manually on ManageWiki before, 
 As the [MediaWiki 1.46](https://meta.miraheze.org/wiki/MediaWiki/1.46) update draws near, the technology team is planning to remove several MediaWiki extensions due to both technical issues and perceived lack of usefulness/community interest.
 
 The list of extensions is on [Tech:Noticeboard/Removing extensions for the MediaWiki 1.46 upgrade](/tech-docs/technoticeboard-removing_extensions_for_the_mediawiki_1.46_upgrade). If your wiki is affected and you want to keep a particular extension, please join the discussion and explain why the extension is important to your wiki. Administrators and bureaucrats on affected wikis will also receive a Echo notification shortly. [PetraMagna](https://meta.miraheze.org/wiki/User:PetraMagna) ([talk](https://meta.miraheze.org/wiki/User_talk:PetraMagna)) 01:22, 19 July 2026 (UTC)
+## New Request for Feedback: RequestWiki redesign 
+
+Please provide your comments on [Request for Feedback: RequestWiki redesign](https://meta.miraheze.org/wiki//Request_for_Feedback:_RequestWiki_redesign) if you have any opinions there.
+
+Thank you,
+
+[Universal Omega (Miraheze)](https://meta.miraheze.org/wiki/User:Universal_Omega_(Miraheze)) ([talk](https://meta.miraheze.org/wiki/User_talk:Universal_Omega_(Miraheze))) 20:09, 12 September 2026 (UTC)
 
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Noticeboard/Archive_1)**
