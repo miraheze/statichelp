@@ -12,7 +12,7 @@ title: Tech:Db182
 | memory = 34GB
 | cpu = 6 cores
 | numa = yes
-| nvme = 800GB
+| nvme = 998GB
 | nvme type = U.2
 | os = Debian 13
 | type = KVM
