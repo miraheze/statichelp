@@ -4,6 +4,116 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-16 
+
+* 22:18 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to all - SUCCESS in 380s
+* 22:12 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to all
+* 19:21 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject211: linux-libc-dev
+* 19:20 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject191: linux-libc-dev
+* 19:20 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject201: linux-libc-dev
+* 19:20 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftproxy171: linux-libc-dev
+* 19:20 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftac171: linux-libc-dev
+* 19:19 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject171: linux-libc-dev
+* 19:19 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftproxy161: linux-libc-dev
+* 19:19 MirahezeLSBot: [void@puppet181] Upgraded packages on test151: linux-libc-dev
+* 19:19 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject181: linux-libc-dev
+* 19:18 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject161: linux-libc-dev
+* 19:18 MirahezeLSBot: [void@puppet181] Upgraded packages on swiftobject151: linux-libc-dev
+* 19:18 MirahezeLSBot: [void@puppet181] Upgraded packages on speedscope211: linux-libc-dev
+* 19:18 MirahezeLSBot: [void@puppet181] Upgraded packages on rdb191: linux-libc-dev
+* 19:17 MirahezeLSBot: [void@puppet181] Upgraded packages on os191: linux-libc-dev
+* 19:17 MirahezeLSBot: [void@puppet181] Upgraded packages on reports171: linux-libc-dev
+* 19:17 MirahezeLSBot: [void@puppet181] Upgraded packages on os151: linux-libc-dev
+* 19:17 MirahezeLSBot: [void@puppet181] Upgraded packages on os162: linux-libc-dev
+* 19:16 MirahezeLSBot: [void@puppet181] Upgraded packages on puppet181: linux-libc-dev
+* 19:16 MirahezeLSBot: [void@puppet181] Upgraded packages on os201: linux-libc-dev
+* 19:16 MirahezeLSBot: [void@puppet181] Upgraded packages on os202: linux-libc-dev
+* 19:16 MirahezeLSBot: [void@puppet181] Upgraded packages on mw211: linux-libc-dev
+* 19:16 MirahezeLSBot: [void@puppet181] Upgraded packages on phorge171: linux-libc-dev
+* 19:15 MirahezeLSBot: [void@puppet181] Upgraded packages on prometheus151: linux-libc-dev
+* 19:15 MirahezeLSBot: [void@puppet181] Upgraded packages on os161: linux-libc-dev
+* 19:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask161: linux-libc-dev
+* 19:15 MirahezeLSBot: [void@puppet181] Upgraded packages on mw212: linux-libc-dev
+* 19:14 MirahezeLSBot: [void@puppet181] Upgraded packages on ns2: linux-libc-dev
+* 19:14 MirahezeLSBot: [void@puppet181] Upgraded packages on mw213: linux-libc-dev
+* 19:14 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask181: linux-libc-dev
+* 19:14 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask171: linux-libc-dev
+* 19:13 MirahezeLSBot: [void@puppet181] Upgraded packages on ns1: linux-libc-dev
+* 19:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask151: linux-libc-dev
+* 19:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mw203: linux-libc-dev
+* 19:13 MirahezeLSBot: [void@puppet181] Upgraded packages on mw202: linux-libc-dev
+* 19:12 MirahezeLSBot: [void@puppet181] Upgraded packages on mw193: linux-libc-dev
+* 19:12 MirahezeLSBot: [void@puppet181] Upgraded packages on mw201: linux-libc-dev
+* 19:12 MirahezeLSBot: [void@puppet181] Upgraded packages on mw192: linux-libc-dev
+* 19:12 MirahezeLSBot: [void@puppet181] Upgraded packages on mw183: linux-libc-dev
+* 19:11 MirahezeLSBot: [void@puppet181] Upgraded packages on mw181: linux-libc-dev
+* 19:11 MirahezeLSBot: [void@puppet181] Upgraded packages on mw191: linux-libc-dev
+* 19:11 MirahezeLSBot: [void@puppet181] Upgraded packages on mem191: linux-libc-dev
+* 19:11 MirahezeLSBot: [void@puppet181] Upgraded packages on mw182: linux-libc-dev
+* 19:10 MirahezeLSBot: [void@puppet181] Upgraded packages on mw163: linux-libc-dev
+* 19:10 MirahezeLSBot: [void@puppet181] Upgraded packages on mw153: linux-libc-dev
+* 19:10 MirahezeLSBot: [void@puppet181] Upgraded packages on mw173: linux-libc-dev
+* 19:10 MirahezeLSBot: [void@puppet181] Upgraded packages on mw172: linux-libc-dev
+* 19:09 MirahezeLSBot: [void@puppet181] Upgraded packages on mw161: linux-libc-dev
+* 19:09 MirahezeLSBot: [void@puppet181] Upgraded packages on mw162: linux-libc-dev
+* 19:09 MirahezeLSBot: [void@puppet181] Upgraded packages on mw171: linux-libc-dev
+* 19:08 MirahezeLSBot: [void@puppet181] Upgraded packages on mw152: linux-libc-dev
+* 19:08 MirahezeLSBot: [void@puppet181] Upgraded packages on mem201: linux-libc-dev
+* 19:08 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo211: linux-libc-dev
+* 19:08 MirahezeLSBot: [void@puppet181] Upgraded packages on graylog161: linux-libc-dev
+* 19:07 MirahezeLSBot: [void@puppet181] Upgraded packages on mon181: linux-libc-dev
+* 19:07 MirahezeLSBot: [void@puppet181] Upgraded packages on mem161: linux-libc-dev
+* 19:07 MirahezeLSBot: [void@puppet181] Upgraded packages on mw151: linux-libc-dev
+* 19:07 MirahezeLSBot: [void@puppet181] Upgraded packages on mem151: linux-libc-dev
+* 19:07 MirahezeLSBot: [void@puppet181] Upgraded packages on kafka182: linux-libc-dev
+* 19:06 MirahezeLSBot: [void@puppet181] Upgraded packages on llm191: linux-libc-dev
+* 19:06 MirahezeLSBot: [void@puppet181] Upgraded packages on ldap171: linux-libc-dev
+* 19:06 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo151: linux-libc-dev
+* 19:06 MirahezeLSBot: [void@puppet181] Upgraded packages on mattermost2: linux-libc-dev
+* 19:05 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud19: libcpupower1, linux-cpupower, and linux-libc-dev
+* 19:05 MirahezeLSBot: [void@puppet181] Upgraded packages on cp161: linux-libc-dev
+* 19:05 MirahezeLSBot: [void@puppet181] Upgraded packages on cp191: linux-libc-dev
+* 19:05 MirahezeLSBot: [void@puppet181] Upgraded packages on cp201: linux-libc-dev
+* 19:04 MirahezeLSBot: [void@puppet181] Upgraded packages on db201: linux-libc-dev
+* 19:04 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud16: libcpupower1, linux-cpupower, and linux-libc-dev
+* 19:04 MirahezeLSBot: [void@puppet181] Upgraded packages on db181: linux-libc-dev
+* 19:04 MirahezeLSBot: [void@puppet181] Upgraded packages on db193: linux-libc-dev
+* 19:03 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud20: libcpupower1, linux-cpupower, and linux-libc-dev
+* 19:03 MirahezeLSBot: [void@puppet181] Upgraded packages on eventgate182: linux-libc-dev
+* 19:03 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud21: libcpupower1, linux-cpupower, and linux-libc-dev
+* 19:02 MirahezeLSBot: [void@puppet181] Upgraded packages on bast161: linux-libc-dev
+* 19:02 MirahezeLSBot: [void@puppet181] Upgraded packages on db192: linux-libc-dev
+* 19:02 MirahezeLSBot: [void@puppet181] Upgraded packages on db161: linux-libc-dev
+* 19:02 MirahezeLSBot: [void@puppet181] Upgraded packages on cp171: linux-libc-dev
+* 19:01 MirahezeLSBot: [void@puppet181] Upgraded packages on db171: linux-libc-dev
+* 19:01 MirahezeLSBot: [void@puppet181] Upgraded packages on db172: linux-libc-dev
+* 19:01 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud15: libcpupower1, linux-cpupower, and linux-libc-dev
+* 19:01 MirahezeLSBot: [void@puppet181] Upgraded packages on bots171: linux-libc-dev
+* 19:00 MirahezeLSBot: [void@puppet181] Upgraded packages on db151: linux-libc-dev
+* 19:00 MirahezeLSBot: [void@puppet181] Upgraded packages on db182: linux-libc-dev
+* 19:00 MirahezeLSBot: [void@puppet181] Upgraded packages on changeprop202: linux-libc-dev
+* 19:00 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud17: libcpupower1, linux-cpupower, and linux-libc-dev
+* 19:00 MirahezeLSBot: [void@puppet181] Upgraded packages on cloud18: libcpupower1, linux-cpupower, and linux-libc-dev
+* 18:59 MirahezeLSBot: [void@puppet181] Upgraded packages on bast181: linux-libc-dev
+* 13:25 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ModifyGroupPermissions --wiki=loginwiki --group=user --addperms=userrights-limited --all-wikis --execute (END - exit=0; time=436s) (T16765)
+* 13:18 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ModifyGroupPermissions --wiki=loginwiki --group=user --addperms=userrights-limited --all-wikis --execute (START) (T16765)
+* 07:54 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 26s
+* 07:53 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 07:53 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 07:53 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 06:25 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 25s
+* 06:25 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 06:25 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 06:25 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 06:21 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 27s
+* 06:20 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 06:20 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 06:20 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 05:55 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=metawiki --setting=wgSVGConverter --remove --all-wikis --execute (END - exit=0; time=309s) (T16762)
+* 05:50 MirahezeLSBot: [petramagna@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:PopulateWikiSettings --wiki=metawiki --setting=wgSVGConverter --remove --all-wikis --execute (START) (T16762)
+* 03:31 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to all - SUCCESS in 405s
+* 03:24 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to all
+
 ## 2026-12-15 
 
 * 21:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject211: login.defs and passwd
