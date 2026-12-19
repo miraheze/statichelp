@@ -4,6 +4,34 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-18 
+
+* 23:45 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'DynamicPageList4'} to all - SUCCESS in 36s
+* 23:45 MirahezeLSBot: [universalomega@test151] finished deploy of {'versions': 'all', 'upgrade_extensions': 'DynamicPageList4'} to test151 - SUCCESS in 7s
+* 23:45 MirahezeLSBot: [universalomega@test151] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'DynamicPageList4'} to test151
+* 23:44 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'DynamicPageList4'} to all
+* 23:43 MirahezeLSBot: [universalomega@test151] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'DynamicPageList4'} to test151
+* 15:05 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php deleteBatch --wiki=totallyhenchwomenwiki /tmp/T16776-8zTOEblb --by-id -r 'Empty file description page, no image attached (import leftover)' (END - exit=0; time=189s) (T16776)
+* 15:02 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php deleteBatch --wiki=totallyhenchwomenwiki /tmp/T16776-8zTOEblb --by-id -r 'Empty file description page, no image attached (import leftover)' (START) (T16776)
+* 13:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=ertwiki --new=ergwiki --user=Waki285 --rename (END - exit=0) (T16773)
+* 13:18 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=ertwiki --new=ergwiki --user=Waki285 (END - exit=0) (T16773)
+* 13:03 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:RecalculateGlobalEditCountForUsers --wiki=metawiki (END - exit=0) (T16758)
+* 13:02 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initEditCount --wiki=powerwikiwiki --background (END - exit=0) (T16758)
+* 12:59 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=powerwikiwiki --import-prefix=powerwiki1 --from=Benedikt --to=Bebed365 (END - exit=0) (T16758)
+* 12:59 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=powerwikiwiki --import-prefix=powerwiki1 --from=Rappen --to=Rappen (END - exit=0) (T16758)
+* 12:59 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=powerwikiwiki --import-prefix=powerwiki1 --from=CarinaMClaesson --to=CarinaMClaesson (END - exit=0) (T16758)
+* 12:58 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=powerwikiwiki --import-prefix=powerwiki1 --from=Benedikt --to=Bebed365 --no-run (END - exit=0) (T16758)
+* 12:58 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=powerwikiwiki --import-prefix=powerwiki1 --from=Rappen --to=Rappen --no-run (END - exit=0) (T16758)
+* 12:58 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=powerwikiwiki --import-prefix=powerwiki1 --from=CarinaMClaesson --to=CarinaMClaesson --no-run (END - exit=0) (T16758)
+* 07:35 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ResetWikiCaches --wiki=metawiki --all-wikis (END - exit=0; time=859s) (T16765)
+* 07:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ResetWikiCaches --wiki=metawiki --all-wikis (START) (T16765)
+* 07:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ModifyGroupPermissions --wiki=metawiki --all-wikis --execute --all-groups --removeperms=userrights-limited (END - exit=0; time=1959s) (T16765)
+* 06:47 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ModifyGroupPermissions --wiki=metawiki --all-wikis --execute --all-groups --removeperms=userrights-limited (START) (T16765)
+* 06:47 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 25s (T16765)
+* 06:46 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16765)
+* 02:46 MirahezeLSBot: [somerandomdeveloper@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'SocialProfile'} to all - SUCCESS in 37s
+* 02:46 MirahezeLSBot: [somerandomdeveloper@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'SocialProfile'} to all
+
 ## 2026-12-17 
 
 * 23:00 MirahezeLSBot: [universalomega@test151] finished deploy of {'versions': 'all', 'upgrade_extensions': 'ManageWiki'} to test151 - SUCCESS in 7s

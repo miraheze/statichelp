@@ -95,5 +95,9 @@ If too many requests (e.g. from scrapers) hit the server at the same time, it ma
 
 Due to the sensitive nature of the subject, information is only available on [Google Docs](https://docs.google.com/document/d/1P3aN4f9y-YCjsCnuFPK6OoTIFGEWaFbzvdLxddvSf7s) which is viewable by anyone with a Foundation account.
 
+## Categories
+
+* [Category:Technology guidelines and guides](https://meta.miraheze.org/wiki/Category:Technology_guidelines_and_guides)
+
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Dealing_with_outages)**
