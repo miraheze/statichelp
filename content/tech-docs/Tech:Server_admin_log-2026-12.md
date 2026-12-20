@@ -4,6 +4,23 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-19 
+
+* 21:34 Jenny on Wiki: I did those two in the other order btw
+* 21:33 MirahezeLSBot: [jenny@mwtask171] metawiki: DELETE FROM echo_unread_wikis WHERE euw_user = 425786 AND euw_wiki = 'arbredevieespoirwiki';
+* 21:33 MirahezeLSBot: [jenny@mwtask171] arbredevieespoirwiki: UPDATE echo_notification SET notification_read_timestamp="20261219203926" WHERE notification_read_timestamp IS NULL AND notification_user=17;
+* 19:36 MirahezeLSBot: [jenny@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php updateSpecialPages --wiki=metawiki (END - exit=0)
+* 17:21 Universal Omega: reboot swiftproxy171
+* 16:52 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:ResetWiki --wiki=loginwiki --dbname=mceurozonewiki --requester=Mrgoofymanlol (END - exit=0) (T16783)
+* 15:55 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php namespaceDupes --wiki=cldwwiki --source-pseudo-namespace=Bucket --fix (END - exit=0) (T16782)
+* 15:53 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php namespaceDupes --wiki=cldwwiki (END - exit=0) (T16782)
+* 15:51 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=sorceryagewiki --new=cursesncalamitywiki --user=Waki285 --rename (END - exit=0) (T16781)
+* 15:49 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=sorceryagewiki --new=cursesncalamitywiki --user=Waki285 (END - exit=0) (T16781)
+* 12:16 MirahezeLSBot: [jenny@mwtask171] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php updateSpecialPages --wiki=metawiki (END - exit=0)
+* 07:18 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php deleteArchivedFiles --wiki=neumastrawiki --delete (END - exit=0) (T16767)
+* 07:18 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php deleteArchivedRevisions --wiki=neumastrawiki --delete (END - exit=0) (T16767)
+* 02:27 PetraMagna: `sudo salt-ssh -E 'cp.*' cmd.run 'varnishadm ban \'obj.status == 301 && req.http.Host == osdev.miraheze.org\''` I used fish and the backslash escape for single quote was added by it
+
 ## 2026-12-18 
 
 * 23:45 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'DynamicPageList4'} to all - SUCCESS in 36s
