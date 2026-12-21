@@ -4,6 +4,31 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-20 
+
+* 20:46 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo211: php-symfony-string, php-symfony-console, php-symfony-filesystem, php-symfony-finder, and php-symfony-process
+* 20:46 MirahezeLSBot: [void@puppet181] Upgraded packages on reports171: php-symfony-string, php-symfony-console, php-symfony-filesystem, php-symfony-finder, and php-symfony-process
+* 20:45 MirahezeLSBot: [void@puppet181] Upgraded packages on test151: php-symfony-string, php-symfony-console, php-symfony-filesystem, php-symfony-finder, and php-symfony-process
+* 20:45 MirahezeLSBot: [void@puppet181] Upgraded packages on mwtask171: php-symfony-string, php-symfony-console, php-symfony-filesystem, php-symfony-finder, and php-symfony-process
+* 20:45 MirahezeLSBot: [void@puppet181] Upgraded packages on matomo151: php-symfony-string, php-symfony-console, php-symfony-filesystem, php-symfony-finder, and php-symfony-process
+* 20:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask181: php-symfony-string, php-symfony-console, php-symfony-filesystem, php-symfony-finder, and php-symfony-process
+* 20:35 SomeRandomDeveloper: deployed config change
+* 08:00 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php sql --wiki=twimcwiki '--query=UPDATE wb_id_counters SET id_value=73 WHERE id_type= **wikibase-item** AND id_value<73' (END - exit=0) (T16785)
+* 05:33 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 25s
+* 05:33 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 05:33 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 05:33 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 05:23 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 25s
+* 05:23 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 05:23 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 05:23 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 03:28 SomeRandomDeveloper: deployed config change for T16787
+* 03:28 SomeRandomDeveloper: sudo salt-ssh -E 'mw.*' cmd.run 'puppet agent --enable'
+* 03:13 SomeRandomDeveloper: sudo salt-ssh -E 'mw.*' cmd.run 'puppet agent --disable "SomeRandomDeveloper"'
+* 03:11 MirahezeLSBot: [somerandomdeveloper@mwtask181] Disabling puppet for SomeRandomDeveloper
+* 03:11 MirahezeLSBot: [somerandomdeveloper@mwtask181] Disabling puppet for --help
+* 02:45 SomeRandomDeveloper: deployed patch for T16787
+
 ## 2026-12-19 
 
 * 21:34 Jenny on Wiki: I did those two in the other order btw
