@@ -4,6 +4,21 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-22 
+
+* 22:16 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'landing', 'landing': True} to all - SUCCESS in 25s
+* 22:16 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'landing', 'landing': True} to all
+* 22:16 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'landing', 'landing': True} to test151 - SUCCESS in 0s
+* 22:16 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'landing', 'landing': True} to test151
+* 20:53 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=ffbefwiki (START)
+* 20:53 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=ffbefwiki --no-updates --username-prefix=fandom:exvius /home/macfan/ffbefwiki-20261222102427.xml (END - exit=0; time=10766s)
+* 20:33 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'landing', 'landing': True} to all - SUCCESS in 26s
+* 20:33 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'landing', 'landing': True} to all
+* 20:33 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'landing', 'landing': True} to test151 - SUCCESS in 0s
+* 20:33 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'landing', 'landing': True} to test151
+* 17:54 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=ffbefwiki --no-updates --username-prefix=fandom:exvius /home/macfan/ffbefwiki-20261222102427.xml (START)
+* 01:46 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=metawiki --old=se_website_adminwiki --new=se_it_adminwiki --user=Universal_Omega --rename (END - exit=0) (T16796)
+
 ## 2026-12-21 
 
 * 23:38 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'l10n': True, 'versions': 'all'} to all - SUCCESS in 41s
