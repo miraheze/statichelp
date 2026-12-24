@@ -58,7 +58,7 @@ Once that's done, the user will be able to login as normal, and you should see t
 
 ## Categories
 
-* [Category:Guides for sysadmins](https://meta.miraheze.org/wiki/Category:Guides_for_sysadmins)
+* [Category:Technology guidelines and guides](https://meta.miraheze.org/wiki/Category:Technology_guidelines_and_guides)
 
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Unattached_local_account)**

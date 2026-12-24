@@ -51,7 +51,7 @@ To renew one of the domains using a legacy certificate (currently only needed fo
 
 ## Categories
 
-* [Category:Guides for sysadmins](https://meta.miraheze.org/wiki/Category:Guides_for_sysadmins)
+* [Category:Technology guidelines and guides](https://meta.miraheze.org/wiki/Category:Technology_guidelines_and_guides)
 
 ----
 **[Go to Source &rarr;](https://meta.miraheze.org/wiki/Tech:Custom_domains)**

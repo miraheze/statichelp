@@ -4,6 +4,112 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-23 
+
+* 22:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy161: sudo
+* 22:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject201: sudo
+* 22:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject211: sudo
+* 22:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject181: sudo
+* 22:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject191: sudo
+* 22:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy171: sudo
+* 22:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject171: sudo
+* 22:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on test151: sudo
+* 22:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject161: sudo
+* 22:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftac171: sudo
+* 22:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on reports171: sudo
+* 22:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject151: sudo
+* 22:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on rdb191: sudo
+* 22:38 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on speedscope211: sudo
+* 22:38 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on puppet181: sudo
+* 22:38 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on prometheus151: sudo
+* 22:38 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os162: sudo
+* 22:37 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os202: sudo
+* 22:37 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os151: sudo
+* 22:37 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os201: sudo
+* 22:36 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on phorge171: sudo
+* 22:36 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os191: sudo
+* 22:36 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os161: sudo
+* 22:36 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask181: sudo
+* 22:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask161: sudo
+* 22:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ns2: sudo
+* 22:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask171: sudo
+* 22:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw212: sudo
+* 22:34 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw203: sudo
+* 22:34 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask151: sudo
+* 22:34 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw211: sudo
+* 22:33 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ns1: sudo
+* 22:33 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw213: sudo
+* 22:33 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw202: sudo
+* 22:33 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw201: sudo
+* 22:32 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw192: sudo
+* 22:32 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw193: sudo
+* 22:32 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw191: sudo
+* 22:31 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw183: sudo
+* 22:31 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw182: sudo
+* 22:31 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw181: sudo
+* 22:31 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw173: sudo
+* 22:30 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw171: sudo
+* 22:30 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw163: sudo
+* 22:30 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw172: sudo
+* 22:29 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw162: sudo
+* 22:29 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw161: sudo
+* 22:29 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw153: sudo
+* 22:29 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem191: sudo
+* 22:28 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw152: sudo
+* 22:28 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on matomo211: sudo
+* 22:28 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw151: sudo
+* 22:27 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem161: sudo
+* 22:27 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on llm191: sudo
+* 22:27 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mon181: sudo
+* 22:27 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on matomo151: sudo
+* 22:26 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on graylog161: sudo
+* 22:26 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem201: sudo
+* 22:26 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on kafka182: sudo
+* 22:26 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem151: sudo
+* 22:25 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ldap171: sudo
+* 22:25 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bots171: sudo
+* 22:25 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mattermost2: sudo
+* 22:25 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp171: sudo
+* 22:24 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp161: sudo
+* 22:24 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp191: sudo
+* 22:24 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud19: sudo
+* 22:23 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud16: sudo
+* 22:23 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud17: sudo
+* 22:23 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bast181: sudo
+* 22:23 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db192: sudo
+* 22:22 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp201: sudo
+* 22:22 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db161: sudo
+* 22:22 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db151: sudo
+* 22:22 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on eventgate182: sudo
+* 22:21 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db201: sudo
+* 22:21 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db171: sudo
+* 22:21 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db182: sudo
+* 22:21 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on changeprop202: sudo
+* 22:20 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db181: sudo
+* 22:20 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud18: sudo
+* 22:20 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud20: sudo
+* 22:20 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud21: sudo
+* 22:19 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db193: sudo
+* 22:19 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud15: sudo
+* 22:19 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db172: sudo
+* 22:19 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bast161: sudo
+* 21:35 MirahezeLSBot: [petramagna@test151] finished deploy of {'folders': '1.47/includes/FileRepo/File'} to test151 - SUCCESS in 0s (T16764)
+* 21:35 MirahezeLSBot: [petramagna@test151] Starting deploy of {'folders': '1.47/includes/FileRepo/File'} to test151 (T16764)
+* 21:09 MirahezeLSBot: [petramagna@puppet181] T16764: sudo salt-ssh -E ^(mw|mwtask|test)[0-9]+ cmd.run systemctl reset-failed 'mediawiki-shellbox-*.scope'
+* 21:04 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'folders': '1.47/vendor'} to all - SUCCESS in 34s (T16764)
+* 21:04 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'folders': '1.47/vendor'} to all (T16764)
+* 20:30 MirahezeLSBot: [petramagna@test151] finished deploy of {'folders': '1.47/vendor'} to test151 - SUCCESS in 0s (T16764)
+* 20:30 MirahezeLSBot: [petramagna@test151] Starting deploy of {'folders': '1.47/vendor'} to test151 (T16764)
+* 18:46 MirahezeLSBot: [waki285@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output. (T16802)
+* 18:43 MirahezeLSBot: [waki285@test151] Starting deploy of {'upgrade_world': True, 'versions': 'all', 'batch': True} to test151 (T16802)
+* 17:48 MirahezeLSBot: [waki285@test151] Starting deploy of {'upgrade_world': True, 'versions': 'all', 'batch': True} to test151 (T16802)
+* 17:43 MirahezeLSBot: [waki285@test151] DEPLOY ABORTED: Non-Zero Exit Code in prep, see output. (T16802)
+* 17:42 MirahezeLSBot: [waki285@test151] Starting deploy of {'upgrade_world': True, 'versions': 'all', 'batch': True} to test151 (T16802)
+* 16:54 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=graalzodiacwiki --new=morrowfellwiki --user=Waki285 --rename (END - exit=0) (T16799)
+* 16:52 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=graalzodiacwiki --new=morrowfellwiki --user=Waki285 (END - exit=0) (T16799)
+* 16:50 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=exiledtravellerswiki --new=projecthengewiki --user=Waki285 --rename (END - exit=0) (T16797)
+* 16:48 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=exiledtravellerswiki --new=projecthengewiki --user=Waki285 (END - exit=0) (T16797)
+
 ## 2026-12-22 
 
 * 22:16 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'landing', 'landing': True} to all - SUCCESS in 25s
