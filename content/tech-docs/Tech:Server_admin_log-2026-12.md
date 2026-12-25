@@ -4,6 +4,27 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-24 
+
+* 21:02 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=ffbefwiki (END - exit=255; time=712s)
+* 20:50 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=ffbefwiki (START)
+* 20:01 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initSiteStats --wiki=ffbefwiki --active --update (END - exit=0)
+* 20:01 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=ffbefwiki (END - exit=137; time=169685s)
+* 16:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp171: haproxy
+* 16:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp161: haproxy
+* 16:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on changeprop202: haproxy
+* 16:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp201: haproxy
+* 16:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp191: haproxy
+* 02:25 MirahezeLSBot: [universalomega@test151] finished deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to test151 - SUCCESS in 78s (T16802)
+* 02:24 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to test151 (T16802)
+* 02:24 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to test151 (T16802)
+* 02:23 MirahezeLSBot: [universalomega@test151] finished deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to test151 - SUCCESS in 86s (T16803)
+* 02:22 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to test151 (T16803)
+* 02:15 MirahezeLSBot: [universalomega@test151] Starting deploy of {'upgrade_world': True, 'force': True, 'versions': 'all', 'batch': True} to test151 (T16803)
+* 00:36 MirahezeLSBot: [petramagna@mwtask181] finished deploy of {'versions': 'all', 'apply_patches': '1.47'} to all - SUCCESS in 128s (T16764)
+* 00:34 MirahezeLSBot: [petramagna@mwtask181] Starting deploy of {'versions': 'all', 'apply_patches': '1.47'} to all (T16764)
+* 00:17 MirahezeLSBot: [jenny@mwtask171] [Tech:Fixing slot roles and content models](/tech-docs/techfixing_slot_roles_and_content_models) on brickgamewiki (T16804)
+
 ## 2026-12-23 
 
 * 22:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy161: sudo
