@@ -42,7 +42,6 @@ sudo MediaWiki\MediaWikiServices::getInstance()->getRevisionStore()->getSlotRows
 
 ## Categories
 
-* [Category:Tech](https://meta.miraheze.org/wiki/Category:Tech)
 * [Category:Technology guidelines and guides](https://meta.miraheze.org/wiki/Category:Technology_guidelines_and_guides)
 
 ----

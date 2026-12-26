@@ -4,6 +4,15 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-25 
+
+* 08:02 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ModifyGroupPermissions --wiki=metawiki --all-wikis --execute --group=user --removeperms=editsitecss,editsitejson,editsitejs (END - exit=0; time=274s) (T16774)
+* 07:57 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ModifyGroupPermissions --wiki=metawiki --all-wikis --execute --group=user --removeperms=editsitecss,editsitejson,editsitejs (START) (T16774)
+* 07:14 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 28s (T16774)
+* 07:13 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16774)
+* 07:13 MirahezeLSBot: [waki285@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 07:13 MirahezeLSBot: [waki285@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+
 ## 2026-12-24 
 
 * 21:02 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=ffbefwiki (END - exit=255; time=712s)
