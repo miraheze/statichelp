@@ -4,6 +4,23 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-26 
+
+* 22:32 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=ffbefwiki (END - exit=255; time=708s)
+* 22:20 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=ffbefwiki (START)
+* 22:06 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 27s
+* 22:06 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 20:53 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all - SUCCESS in 41s
+* 20:53 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all
+* 20:45 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all - SUCCESS in 39s
+* 20:45 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all
+* 20:22 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': ['MirahezeMagic', 'RequestImport']} to all - SUCCESS in 40s
+* 20:21 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': ['MirahezeMagic', 'RequestImport']} to all
+* 20:09 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 27s
+* 20:09 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 19:47 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all - SUCCESS in 46s
+* 19:46 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all
+
 ## 2026-12-25 
 
 * 08:02 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php ManageWiki:ModifyGroupPermissions --wiki=metawiki --all-wikis --execute --group=user --removeperms=editsitecss,editsitejson,editsitejs (END - exit=0; time=274s) (T16774)
