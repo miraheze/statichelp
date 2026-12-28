@@ -4,6 +4,33 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-27 
+
+* 23:56 MirahezeLSBot: [universalomega@mwtask181] swift delete miraheze-metawiki-requestimport --prefix=bioshockwiki-20261227220453-images/1.png
+* 23:45 MirahezeLSBot: [universalomega@mwtask181] swift delete miraheze-metawiki-requestimport --prefix=bioshockwiki-20261227220453-images/Ferriswheel.jpg
+* 23:44 MirahezeLSBot: [universalomega@mwtask181] swift delete miraheze-metawiki-requestimport --prefix=bioshockwiki-20261227220453-images/Important.png
+* 14:36 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:RecalculateGlobalEditCountForUsers --wiki=metawiki /home/waki285/T16824-astro.txt (END - exit=0) (T16824)
+* 14:35 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initEditCount --wiki=fliplinestudioswiki --background (END - exit=0) (T16824)
+* 14:34 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=fliplinestudioswiki --import-prefix=wikia:fliplinestudios '--from=Aussie McQueen' --to=AstroSmokey (END - exit=0) (T16824)
+* 14:33 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=fliplinestudioswiki --import-prefix=wikia:fliplinestudios --from=AstroSmokey19 --to=AstroSmokey (END - exit=0) (T16824)
+* 14:33 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=fliplinestudioswiki --import-prefix=wikia:fliplinestudios --from=AstroSmokey19 --to=AstroSmokey --no-run (END - exit=0) (T16824)
+* 08:46 MirahezeLSBot: [petramagna@mwtask181] sudo -H -u www-data /usr/local/bin/backupwikis.py --start=sq --end=sr
+* 08:42 PetraMagna: That was incorrect. I ran `sudo -u www-data /usr/local/bin/backupwikis.py --start=sq --end=sr --log` which should only archive a handful of missing wikis in Dec.
+* 08:42 MirahezeLSBot: [petramagna@mwtask181] AUTOMATIC: Archival of all public wikis to Internet Archive has begun...
+* 04:05 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=wings_of_glorywiki (END - exit=0; time=133s)
+* 04:03 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=wings_of_glorywiki (START)
+* 04:03 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=wings_of_glorywiki --no-updates --username-prefix=fandom:wings-of-glory /home/universalomega/wings_of_glorywiki-20261227034705.xml (END - exit=1; time=458s)
+* 03:55 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=wings_of_glorywiki --no-updates --username-prefix=fandom:wings-of-glory /home/universalomega/wings_of_glorywiki-20261227034705.xml (START)
+* 03:54 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initSiteStats --wiki=wings_of_glorywiki --active --update (END - exit=0)
+* 03:54 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=wings_of_glorywiki (END - exit=0; time=2s)
+* 03:54 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=wings_of_glorywiki (START)
+* 03:54 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=wings_of_glorywiki --no-updates --username-prefix=fandom:wings-of-glory /home/universalomega/wings_of_glorywiki-20261227034705.xml (END - exit=1; time=18s)
+* 03:54 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=wings_of_glorywiki --no-updates --username-prefix=fandom:wings-of-glory /home/universalomega/wings_of_glorywiki-20261227034705.xml (START)
+* 02:55 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'SocialProfile'} to all - SUCCESS in 40s
+* 02:54 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'SocialProfile'} to all
+* 02:35 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all - SUCCESS in 42s
+* 02:34 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'versions': 'all', 'upgrade_extensions': 'RequestImport'} to all
+
 ## 2026-12-26 
 
 * 22:32 MirahezeLSBot: [macfan@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=ffbefwiki (END - exit=255; time=708s)

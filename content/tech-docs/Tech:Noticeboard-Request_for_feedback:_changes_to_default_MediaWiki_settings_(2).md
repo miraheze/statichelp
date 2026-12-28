@@ -35,6 +35,33 @@ Please discuss enabling this option for all wikis that did not change this optio
  `{{ {{oppose|weak}} }}` per [Unfunktion](https://meta.miraheze.org/wiki/User:Unfunktion)'s comments. The *need* isn't significant enough to make this default. [Doug](https://meta.miraheze.org/wiki/User:Doug) ([talk](https://meta.miraheze.org/wiki/User_talk:Doug)) 19:51, 22 November 2026 (UTC)
  `{{ {{Abstain}} }}`, because as per now, I've been regularly using a mixed of Visual editor and Wikitext since the dawn of Wikipedia editing, so I'm don't really mind by adding it as additional features since it's already existed in Wikipedia and doesn't really help me that much other than the guys that used to a programming software interface [Tado](https://meta.miraheze.org/wiki/User:Tado) ([talk](https://meta.miraheze.org/wiki/User_talk:Tado)) 01:25, 24 November 2026 (UTC)
  `{{ {{Support|strong}} }}` This is not discoverable well on small screens due to being collapsed into a indistinguishable icon, and I believe making it the default will help discovery of it. [SeverityDuckling](https://meta.miraheze.org/wiki/User:SeverityDuckling) ([talk](https://meta.miraheze.org/wiki/User_talk:SeverityDuckling)) 16:16, 5 December 2026 (UTC)
+ `{{ {{Abstain}} }}` leaning towards `{{ {{Oppose}} }}` ... No, I will not use strong / weak ... This is still a vote to abstain, not oppose ...
+         [Proposal 1: enable syntax highlighting by default](#proposal-1-enable-syntax-highlighting-by-default)
+          CodeMirror [mw:Extension:CodeMirror](https://meta.miraheze.org/wiki/mw:Extension:CodeMirror)
+   ... 0 ...
+       I think it would be better to educate the farmer, wiki manager, bureaucrat, rather than change settings on them.
+             Despite all the improvements, the most difficult part of being a Wiki Manager is knowing how to phrase a question.
+                   Because after something changes, then how does one say, it used to do this, now it looks like this, and then if I do this, how do I get back this ... ... ... Once the Farmer is in this situation, no one really remembers about the change. If they wait a few years before they ask, it gets more confusing. I think it's better to make the literature available.
+   ... 1 ...
+       With this said, it's possible that they want to keep the change but, once in a while, they may want to go back to the other setting, just because ... ... ...
+             Is there a way to offer the CodeMirror Extension from the Edit Screen? Then they could choose to try or not.
+                   Also, maybe it might be a good idea to build a feature or button that they can click on to see what Extensions can be used with the Editor in general ... eg ... it will show a list of CodeMirror and any other Extensions so that the Bureaucrat can try them out one at a time knowing where the effect will actually show on their site. <br /><br /> Most of the time, people enable a setting because they think it will do what the name means to them ... and then later the site doesn't do what it should but they don't see the connection because they didn't see anything happen at the time when they enabled the setting.
+   ... 2 ...
+       Another reason to be against enabling CodeMirror Extension is the coloring ...
+             More color, more shapes, symbols, etc, doesn't make text more readable ... Unless one codes regularly, this just makes more work on the reader to find what they are looking for. And then after they touch it and make changes, these highlights will change.
+   --- [Imamy](https://meta.miraheze.org/wiki/User:Imamy) ([talk](https://meta.miraheze.org/wiki/User_talk:Imamy)) [Imamy](https://meta.miraheze.org/wiki/User:Imamy) ([talk](https://meta.miraheze.org/wiki/User_talk:Imamy)) 18:58, 27 December 2026 (UTC)
+      Because after something changes, then how does one say, it used to do this, now it looks like this, and then if I do this, how do I get back this
+      If people don't want syntax highlighting then they can press the "Syntax" button to turn it off. This RfF is just about making it on by default. [Jenny on Wiki](https://meta.miraheze.org/wiki/User:Jenny_on_Wiki) ([talk](https://meta.miraheze.org/wiki/User_talk:Jenny_on_Wiki)) 19:22, 27 December 2026 (UTC)
+                Your suggestion falls under education ...
+             To expect them to know where to look and make changes is what provokes users to make more unexpected changes ...
+                Imagine if you woke up one day and someone moved your car keys ... You didn't make time to search ... It's a small change but it might not be a small change to the one who it affects at the moment the user notices the change ...
+         --- [Imamy](https://meta.miraheze.org/wiki/User:Imamy) ([talk](https://meta.miraheze.org/wiki/User_talk:Imamy)) 19:32, 27 December 2026 (UTC)
+            I think it's a good argument that you want admins to know how to make changes like this on their wikis, but at the same time it's just about making the normal editing experience better for everyone who uses the site. Having sensible defaults goes a long way towards that goal.
+            Imagine if you woke up one day and someone moved your car keys
+            well in this case it would be more like moving your car keys with a note saying that your car keys are now in a different location, and if you don't like that new location you can just put them back where they originally were. Disabling syntax highlighting for yourself is as simple as pressing a button on the editor. [Jenny on Wiki](https://meta.miraheze.org/wiki/User:Jenny_on_Wiki) ([talk](https://meta.miraheze.org/wiki/User_talk:Jenny_on_Wiki)) 22:44, 27 December 2026 (UTC)
+                   What bothers me is that they do not expect it. Most people expect to find everything where they put it.
+                      Going back to the keys ... What if you had seconds to move the car and you couldn't find your keys?
+               --- [Imamy](https://meta.miraheze.org/wiki/User:Imamy) ([talk](https://meta.miraheze.org/wiki/User_talk:Imamy)) 22:57, 27 December 2026 (UTC)
 
 ### Discussion 1b 
 
@@ -46,6 +73,12 @@ Please discuss enabling this option only for new wikis. [PetraMagna](https://met
  `{{ {{Support}} }}` only for new wikis. I am of the opinion that it would be needlessly disruptive otherwise. - [JaneBuzJane](https://meta.miraheze.org/wiki/User:JaneBuzJane) ([talk](https://meta.miraheze.org/wiki/User_talk:JaneBuzJane)) 13:48, 18 October 2026 (UTC)
  `{{ {{abstain}} }}` I would support this only after the slow autocompletion bug is fixed for admins (so after 1.47, if it's decided not to backport the bugfix). Most smaller wikis are edited largely by admins, and the slowness of the autocompletion in syntax highlighting is basically the entire reason I choose not to use it. It's also a fairly easy thing to turn on (just one click), so I don't see any real need to make it default, honestly. [Emiliers](https://meta.miraheze.org/wiki/User:Emiliers) ([talk](https://meta.miraheze.org/wiki/User_talk:Emiliers)) 12:32, 7 November 2026 (UTC)
  `{{ {{weak support}} }}`, as per points stated above. I prefer syntax highlighting but it also occasionally makes my eyes go crazy for some reason... [Potatoes-1234](https://meta.miraheze.org/wiki/User:Potatoes-1234) ([talk](https://meta.miraheze.org/wiki/User_talk:Potatoes-1234)) 14:00, 1 December 2026 (UTC)
+ `{{ {{oppose}} }}`
+         [Proposal 1: enable syntax highlighting by default](#proposal-1-enable-syntax-highlighting-by-default)
+         [Discussion 1b](#discussion-1b) ... enabling this option only for new wikis ...
+       I feel that it's never a good idea to enable Extensions for some wikis and then enable different Extensions for others ... That's like keeping everyone in the dark as to what their wiki is capable of doing, depending on which era or generation that their request falls under ...
+             I would prefer to make self education possible ... via tutorials, or some info page or if they can visit some type of Model Wiki ... I would feel better to let the Farmer, Wiki Manager, Bureaucrat, make that decision ...
+   --- [Imamy](https://meta.miraheze.org/wiki/User:Imamy) ([talk](https://meta.miraheze.org/wiki/User_talk:Imamy)) 19:09, 27 December 2026 (UTC)
 
 ## Proposal 2: enable edit recovery by default 
 

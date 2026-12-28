@@ -33,6 +33,8 @@ Other statistics can be found on [this page](https://meta.miraheze.org/wiki/User
 
 ## Wiki request status per month 
 
+See also [Data:Monthly wiki requests.chart](https://meta.miraheze.org/wiki/Data:Monthly_wiki_requests.chart).
+
 | + |
 | Month | Approved | Declined | Abandoned | Total requests | % approved | AI approved | % AI approved |
 | --- | --- | --- | --- | --- | --- | --- | --- |
