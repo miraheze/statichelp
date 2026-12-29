@@ -4,6 +4,104 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-28 
+
+* 23:00 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'config': True, 'force': True} to all - SUCCESS in 21s
+* 23:00 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'config': True, 'force': True} to all
+* 22:59 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'config': True, 'force': True} to all - SUCCESS in 19s
+* 22:30 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'config': True, 'force': True} to all
+* 21:59 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject201: mariadb-common and libmariadb3
+* 21:59 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject171: mariadb-common and libmariadb3
+* 21:58 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject161: mariadb-common and libmariadb3
+* 21:58 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject211: mariadb-common and libmariadb3
+* 21:58 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject191: mariadb-common and libmariadb3
+* 21:58 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on test151: mariadb-common and libmariadb3
+* 21:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject181: mariadb-common and libmariadb3
+* 21:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy161: mariadb-common and libmariadb3
+* 21:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy171: mariadb-common and libmariadb3
+* 21:57 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftac171: mariadb-common and libmariadb3
+* 21:56 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject151: mariadb-common and libmariadb3
+* 21:56 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on rdb191: mariadb-common and libmariadb3
+* 21:56 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on speedscope211: mariadb-common and libmariadb3
+* 21:56 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on prometheus151: mariadb-common and libmariadb3
+* 21:55 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on reports171: mariadb-common, libmariadb3, mariadb-client-core, and mariadb-client
+* 21:55 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on puppet181: mariadb-common and libmariadb3
+* 21:55 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os202: mariadb-common and libmariadb3
+* 21:55 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on phorge171: mariadb-common, libmariadb3, mariadb-client-core, and mariadb-client
+* 21:54 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os201: mariadb-common and libmariadb3
+* 21:54 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os162: mariadb-common and libmariadb3
+* 21:54 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os191: mariadb-common and libmariadb3
+* 21:54 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os161: mariadb-common and libmariadb3
+* 21:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os151: mariadb-common and libmariadb3
+* 21:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ns2: mariadb-common and libmariadb3
+* 21:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask181: mariadb-common and libmariadb3
+* 21:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw213: mariadb-common and libmariadb3
+* 21:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask161: mariadb-common and libmariadb3
+* 21:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask151: mariadb-common and libmariadb3
+* 21:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw201: mariadb-common and libmariadb3
+* 21:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask171: mariadb-common and libmariadb3
+* 21:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw211: mariadb-common and libmariadb3
+* 21:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw203: mariadb-common and libmariadb3
+* 21:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw202: mariadb-common and libmariadb3
+* 21:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw212: mariadb-common and libmariadb3
+* 21:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ns1: mariadb-common and libmariadb3
+* 21:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw193: mariadb-common and libmariadb3
+* 21:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw181: mariadb-common and libmariadb3
+* 21:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw192: mariadb-common and libmariadb3
+* 21:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw191: mariadb-common and libmariadb3
+* 21:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw182: mariadb-common and libmariadb3
+* 21:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw183: mariadb-common and libmariadb3
+* 21:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw173: mariadb-common and libmariadb3
+* 21:48 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw163: mariadb-common and libmariadb3
+* 21:48 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw153: mariadb-common and libmariadb3
+* 21:48 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw171: mariadb-common and libmariadb3
+* 21:48 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw162: mariadb-common and libmariadb3
+* 21:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw172: mariadb-common and libmariadb3
+* 21:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw161: mariadb-common and libmariadb3
+* 21:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem191: mariadb-common and libmariadb3
+* 21:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw152: mariadb-common and libmariadb3
+* 21:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw151: mariadb-common and libmariadb3
+* 21:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem201: mariadb-common and libmariadb3
+* 21:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on matomo211: mariadb-common and libmariadb3
+* 21:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on graylog161: mariadb-common and libmariadb3
+* 21:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on kafka182: mariadb-common and libmariadb3
+* 21:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem151: mariadb-common and libmariadb3
+* 21:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem161: mariadb-common and libmariadb3
+* 21:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on llm191: mariadb-common and libmariadb3
+* 21:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on matomo151: mariadb-common and libmariadb3
+* 21:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ldap171: mariadb-common and libmariadb3
+* 21:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bots171: mariadb-common and libmariadb3
+* 21:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mattermost2: mariadb-common and libmariadb3
+* 21:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp161: mariadb-common and libmariadb3
+* 21:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp171: mariadb-common and libmariadb3
+* 21:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp201: mariadb-common and libmariadb3
+* 21:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud20: mariadb-common and libmariadb3
+* 21:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud19: mariadb-common and libmariadb3
+* 21:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp191: mariadb-common and libmariadb3
+* 21:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud16: mariadb-common and libmariadb3
+* 21:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud17: mariadb-common and libmariadb3
+* 21:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud21: mariadb-common and libmariadb3
+* 21:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on eventgate182: mariadb-common and libmariadb3
+* 21:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bast161: mariadb-common and libmariadb3
+* 21:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on changeprop202: mariadb-common and libmariadb3
+* 21:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud18: mariadb-common and libmariadb3
+* 21:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bast181: mariadb-common and libmariadb3
+* 21:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud15: mariadb-common and libmariadb3
+* 17:31 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 30s (T16702)
+* 17:31 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16702)
+* 10:29 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=dimensionaldevisionswiki --new=dimensionaldivisionswiki --user=Waki285 --rename (END - exit=0) (T16829)
+* 10:27 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=dimensionaldevisionswiki --new=dimensionaldivisionswiki --user=Waki285 (END - exit=0) (T16829)
+* 10:25 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=libraryoflarpwiki --new=vitaexlibriswiki --user=Waki285 --rename (END - exit=0) (T16826)
+* 10:23 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=libraryoflarpwiki --new=vitaexlibriswiki --user=Waki285 (END - exit=0) (T16826)
+* 10:22 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=ahyocalliwiki --new=xenimootlalliwiki --user=Waki285 --rename (END - exit=0) (T16825)
+* 10:20 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=ahyocalliwiki --new=xenimootlalliwiki --user=Waki285 (END - exit=0) (T16825)
+* 07:49 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initSiteStats --wiki=bioshockwiki --active --update (END - exit=0)
+* 07:49 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=bioshockwiki (END - exit=0; time=6133s)
+* 06:07 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php rebuildall --wiki=bioshockwiki (START)
+* 06:07 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=bioshockwiki --no-updates --username-prefix=fandom:bioshock /home/universalomega/bioshockwiki-20261226175705.xml (END - exit=0; time=5501s)
+* 04:35 MirahezeLSBot: [universalomega@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php importDump --wiki=bioshockwiki --no-updates --username-prefix=fandom:bioshock /home/universalomega/bioshockwiki-20261226175705.xml (START)
+* 00:20 MirahezeLSBot: [universalomega@mwtask181] swift delete miraheze-bioshockwiki-local-public --prefix=archive
+
 ## 2026-12-27 
 
 * 23:56 MirahezeLSBot: [universalomega@mwtask181] swift delete miraheze-metawiki-requestimport --prefix=bioshockwiki-20261227220453-images/1.png
