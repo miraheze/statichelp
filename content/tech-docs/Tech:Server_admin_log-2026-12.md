@@ -4,6 +4,21 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-29 
+
+* 14:11 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=acombogamewiki --new=robrawlwiki --user=Waki285 --rename (END - exit=0) (T16835)
+* 14:09 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=acombogamewiki --new=robrawlwiki --user=Waki285 (END - exit=0) (T16835)
+* 11:08 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:RecalculateGlobalEditCountForUsers --wiki=testwiki /tmp/t16828-users.txt (END - exit=0) (T16828)
+* 11:08 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php initEditCount --wiki=vocaloidlyricswiki --background (END - exit=0)
+* 11:07 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=vocaloidlyricswiki --import-prefix=imported --from=BambiBambi --to=BambiBambi (END - exit=0) (T16828)
+* 11:07 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=vocaloidlyricswiki --import-prefix=wikia:vocaloidlyrics --from=BambiBambi --to=BambiBambi (END - exit=0) (T16828)
+* 11:07 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=vocaloidlyricswiki --import-prefix=fandom:vocaloidlyrics --from=BambiBambi --to=BambiBambi (END - exit=0) (T16828)
+* 10:53 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:AssignImportedEdits --wiki=kards_enwiki --import-prefix=fandom:kards --from=TigerZhang3 --to=TigerZhang (END - exit=0) (T16832)
+* 10:53 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php reassignEdits --wiki=kards_enwiki TigerZhang2 TigerZhang (END - exit=0) (T16832)
+* 10:53 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php reassignEdits --wiki=kards_enwiki TigerZhang1004 TigerZhang (END - exit=0) (T16832)
+* 09:27 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=srfwiki --new=rfsrwiki --user=Waki285 --rename (END - exit=0) (T16831)
+* 09:25 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=srfwiki --new=rfsrwiki --user=Waki285 (END - exit=0) (T16831)
+
 ## 2026-12-28 
 
 * 23:00 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'config': True, 'force': True} to all - SUCCESS in 21s
