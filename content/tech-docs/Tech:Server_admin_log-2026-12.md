@@ -4,6 +4,140 @@ title: Tech:Server admin log/2026-12
 
 `{{ {{Server admin log/nav}} }}`
 
+## 2026-12-30 
+
+* 21:46 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 25s
+* 21:46 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 21:46 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 21:46 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all
+* 20:56 MirahezeLSBot: [universalomega@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 24s (T16839)
+* 20:56 MirahezeLSBot: [universalomega@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16839)
+* 20:55 MirahezeLSBot: [universalomega@test151] finished deploy of {'pull': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 20:55 MirahezeLSBot: [universalomega@test151] Starting deploy of {'pull': 'config', 'config': True} to test151
+* 20:12 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on test151: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:12 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw181: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:12 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw211: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:11 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw212: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:11 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw203: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:11 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask181: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:11 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask151: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:10 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw213: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:10 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw172: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:10 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw191: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:09 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask171: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:09 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw202: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:09 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask161: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:08 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw193: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:08 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw173: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:08 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw162: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:08 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw183: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:07 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw153: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:07 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw201: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:07 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw192: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:06 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw163: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:06 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw182: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:06 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw151: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:06 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw152: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:05 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw171: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 20:05 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw161: libimage-magick-perl, imagemagick-7-common, libmagickcore-7.q16-10, libimage-magick-q16-perl, libmagickwand-7.q16-10, imagemagick-7.q16, imagemagick, and libmagickcore-7.q16-10-extra
+* 18:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject201: linux-libc-dev
+* 18:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject211: linux-libc-dev
+* 18:53 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject181: linux-libc-dev
+* 18:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy171: linux-libc-dev
+* 18:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on test151: linux-libc-dev
+* 18:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject191: linux-libc-dev
+* 18:52 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftproxy161: linux-libc-dev
+* 18:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftac171: linux-libc-dev
+* 18:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject171: linux-libc-dev
+* 18:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject161: linux-libc-dev
+* 18:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on speedscope211: linux-libc-dev
+* 18:51 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on swiftobject151: linux-libc-dev
+* 18:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on reports171: linux-libc-dev
+* 18:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on rdb191: linux-libc-dev
+* 18:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os191: linux-libc-dev
+* 18:50 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os151: linux-libc-dev
+* 18:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os162: linux-libc-dev
+* 18:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os201: linux-libc-dev
+* 18:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on puppet181: linux-libc-dev
+* 18:49 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os202: linux-libc-dev
+* 18:48 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on prometheus151: linux-libc-dev
+* 18:48 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ns2: linux-libc-dev
+* 18:48 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on phorge171: linux-libc-dev
+* 18:48 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw213: linux-libc-dev
+* 18:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on os161: linux-libc-dev
+* 18:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask171: linux-libc-dev
+* 18:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw212: linux-libc-dev
+* 18:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask181: linux-libc-dev
+* 18:47 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ns1: linux-libc-dev
+* 18:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw211: linux-libc-dev
+* 18:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask161: linux-libc-dev
+* 18:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mwtask151: linux-libc-dev
+* 18:46 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw203: linux-libc-dev
+* 18:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw202: linux-libc-dev
+* 18:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw193: linux-libc-dev
+* 18:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw201: linux-libc-dev
+* 18:45 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw192: linux-libc-dev
+* 18:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on ldap171: linux-libc-dev
+* 18:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw183: linux-libc-dev
+* 18:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw181: linux-libc-dev
+* 18:44 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw182: linux-libc-dev
+* 18:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw163: linux-libc-dev
+* 18:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw191: linux-libc-dev
+* 18:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw173: linux-libc-dev
+* 18:43 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem191: linux-libc-dev
+* 18:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw172: linux-libc-dev
+* 18:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw161: linux-libc-dev
+* 18:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw153: linux-libc-dev
+* 18:42 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw171: linux-libc-dev
+* 18:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw162: linux-libc-dev
+* 18:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on matomo211: linux-libc-dev
+* 18:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw152: linux-libc-dev
+* 18:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem201: linux-libc-dev
+* 18:41 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on kafka182: linux-libc-dev
+* 18:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mon181: linux-libc-dev
+* 18:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem161: linux-libc-dev
+* 18:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mem151: linux-libc-dev
+* 18:40 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mw151: linux-libc-dev
+* 18:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on llm191: linux-libc-dev
+* 18:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on mattermost2: linux-libc-dev
+* 18:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on matomo151: linux-libc-dev
+* 18:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on graylog161: linux-libc-dev
+* 18:39 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp161: linux-libc-dev
+* 18:38 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp171: linux-libc-dev
+* 18:38 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp191: linux-libc-dev
+* 18:38 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on eventgate182: linux-libc-dev
+* 18:38 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud20: libcpupower1, linux-cpupower, and linux-libc-dev
+* 18:37 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud19: libcpupower1, linux-cpupower, and linux-libc-dev
+* 18:37 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bast181: linux-libc-dev
+* 18:37 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cp201: linux-libc-dev
+* 18:37 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db182: linux-libc-dev
+* 18:36 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db181: linux-libc-dev
+* 18:36 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db201: linux-libc-dev
+* 18:36 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db192: linux-libc-dev
+* 18:36 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud17: libcpupower1, linux-cpupower, and linux-libc-dev
+* 18:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bast161: linux-libc-dev
+* 18:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db151: linux-libc-dev
+* 18:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db193: linux-libc-dev
+* 18:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db171: linux-libc-dev
+* 18:35 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud16: libcpupower1, linux-cpupower, and linux-libc-dev
+* 18:34 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud15: libcpupower1, linux-cpupower, and linux-libc-dev
+* 18:34 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db172: linux-libc-dev
+* 18:34 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on bots171: linux-libc-dev
+* 18:34 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on changeprop202: linux-libc-dev
+* 18:33 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud18: libcpupower1, linux-cpupower, and linux-libc-dev
+* 18:33 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on cloud21: libcpupower1, linux-cpupower, and linux-libc-dev
+* 18:33 MirahezeLSBot: [universalomega@puppet181] Upgraded packages on db161: linux-libc-dev
+* 18:03 MirahezeLSBot: [waki285@test151] finished deploy of {'pr': 6704, 'pr_repo': 'config', 'config': True} to test151 - SUCCESS in 0s
+* 18:03 MirahezeLSBot: [waki285@test151] Starting deploy of {'pr': 6704, 'pr_repo': 'config', 'config': True} to test151
+* 17:49 MirahezeLSBot: [waki285@test151] finished deploy of {'pr': 6704, 'pr_repo': 'config', 'config': True} to test151 - SUCCESS in 1s
+* 17:49 MirahezeLSBot: [waki285@test151] Starting deploy of {'pr': 6704, 'pr_repo': 'config', 'config': True} to test151
+* 11:29 MirahezeLSBot: [waki285@mwtask181] finished deploy of {'pull': 'config', 'config': True} to all - SUCCESS in 27s (T16596)
+* 11:29 MirahezeLSBot: [waki285@mwtask181] Starting deploy of {'pull': 'config', 'config': True} to all (T16596)
+* 04:57 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=mudpitunofficialwiki --new=mudpitwiki --user=Waki285 --rename (END - exit=0) (T16833)
+* 04:55 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=mudpitunofficialwiki --new=mudpitwiki --user=Waki285 (END - exit=0) (T16833)
+* 04:54 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php CentralAuth:RecalculateGlobalEditCountForUsers --wiki=kards_enwiki /tmp/t16832_users.txt (END - exit=0) (T16832)
+* 04:54 Waki285: Updated user_editcount (including deleted edits) on kards_enwiki for TigerZhang (T16832)
+
 ## 2026-12-29 
 
 * 14:11 MirahezeLSBot: [waki285@mwtask181] sudo -u www-data php /srv/mediawiki/1.47/maintenance/run.php MirahezeMagic:RenameDatabase --wiki=loginwiki --old=acombogamewiki --new=robrawlwiki --user=Waki285 --rename (END - exit=0) (T16835)
